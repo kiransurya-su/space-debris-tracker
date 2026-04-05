@@ -1,0 +1,255 @@
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:19:28.105Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:19:31.006Z"}
+{"level":"error","message":"Automation startup error: getRiskScore is not a function","timestamp":"2026-04-05T14:19:34.749Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:19:44.166Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:19:50.925Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:20:03.958Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:20:11.236Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:20:24.531Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:20:30.694Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:20:44.180Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:20:53.653Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:21:00.735Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:21:15.335Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:21:24.035Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:21:31.038Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:21:40.802Z"}
+{"level":"error","message":"Failed to fetch growth prediction: Request failed with status code 404","timestamp":"2026-04-05T14:21:42.291Z"}
+{"level":"error","message":"Failed to fetch risk matrix: Request failed with status code 404","timestamp":"2026-04-05T14:21:42.298Z"}
+{"level":"error","message":"Failed to fetch growth prediction: Request failed with status code 404","timestamp":"2026-04-05T14:21:42.313Z"}
+{"level":"error","message":"Failed to fetch risk matrix: Request failed with status code 404","timestamp":"2026-04-05T14:21:42.336Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:21:57.689Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:22:08.121Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:22:16.351Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:22:26.476Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:22:38.374Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:22:45.963Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:22:55.893Z"}
+{"level":"error","message":"Failed to fetch growth prediction: Request failed with status code 404","timestamp":"2026-04-05T14:22:58.908Z"}
+{"level":"error","message":"Failed to fetch risk matrix: Request failed with status code 404","timestamp":"2026-04-05T14:22:58.927Z"}
+{"level":"error","message":"Failed to fetch growth prediction: Request failed with status code 404","timestamp":"2026-04-05T14:22:58.966Z"}
+{"level":"error","message":"Failed to fetch risk matrix: Request failed with status code 404","timestamp":"2026-04-05T14:22:59.024Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:23:06.193Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:23:16.149Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:23:27.783Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:23:32.947Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:23:41.990Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:23:53.356Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:24:01.959Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:24:10.809Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:24:23.692Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:24:33.551Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:24:43.068Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:24:52.311Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:25:01.731Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:25:13.233Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:25:20.788Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:25:33.774Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:25:43.893Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:25:53.212Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:26:01.966Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:26:10.722Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:26:21.610Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:26:31.035Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:26:43.089Z"}
+{"level":"error","message":"Automation startup error: getRiskScore is not a function","timestamp":"2026-04-05T14:27:47.991Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:27:57.666Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:28:07.378Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:28:17.317Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:28:23.140Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:28:28.018Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:28:31.080Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:28:40.728Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:28:41.450Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:28:51.085Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:28:51.628Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:28:54.045Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:28:55.056Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:29:01.391Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:29:11.246Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:29:21.167Z"}
+{"level":"error","message":"Failed to fetch growth prediction: ","timestamp":"2026-04-05T14:29:25.178Z"}
+{"level":"error","message":"Failed to fetch risk matrix: ","timestamp":"2026-04-05T14:29:25.234Z"}
+{"level":"error","message":"Failed to fetch growth prediction: ","timestamp":"2026-04-05T14:29:25.327Z"}
+{"level":"error","message":"Failed to fetch risk matrix: ","timestamp":"2026-04-05T14:29:25.506Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:29:31.845Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:29:42.325Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:29:51.262Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:30:01.252Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:30:11.433Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:30:21.119Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:30:31.029Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:30:41.138Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:30:51.160Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:31:01.284Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:31:10.680Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:31:21.230Z"}
+{"level":"error","message":"Failed to fetch risk matrix: ","timestamp":"2026-04-05T14:31:28.027Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:31:31.434Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:31:41.112Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:31:51.691Z"}
+{"level":"error","message":"Failed to fetch growth prediction: ","timestamp":"2026-04-05T14:31:53.550Z"}
+{"level":"error","message":"Failed to fetch risk matrix: ","timestamp":"2026-04-05T14:31:53.565Z"}
+{"level":"error","message":"Failed to fetch growth prediction: ","timestamp":"2026-04-05T14:31:53.588Z"}
+{"level":"error","message":"Failed to fetch risk matrix: ","timestamp":"2026-04-05T14:31:53.614Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:32:00.979Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:32:11.086Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:32:21.163Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:32:30.960Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:32:41.416Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:32:50.564Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:33:00.608Z"}
+{"level":"error","message":"Failed to fetch risk matrix: ","timestamp":"2026-04-05T14:33:02.399Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:33:10.500Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:33:20.523Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:33:30.977Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:34:21.876Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:34:28.123Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:34:28.575Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:34:37.400Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:34:47.534Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:34:49.523Z"}
+{"level":"error","message":"Failed to fetch risk matrix: ","timestamp":"2026-04-05T14:34:49.553Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:34:55.835Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:35:07.323Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:35:14.744Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:35:25.572Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:35:31.079Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:35:40.725Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:35:50.746Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:36:00.689Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:36:10.683Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:36:20.699Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:36:30.847Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:36:40.702Z"}
+{"level":"error","message":"Automation startup error: getRiskScore is not a function","timestamp":"2026-04-05T14:36:48.446Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:36:50.038Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:36:50.242Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:37:00.339Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:37:10.363Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:37:20.343Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:37:30.324Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:37:40.372Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:37:50.378Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:38:00.402Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:38:10.519Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:38:20.363Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:38:30.435Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:38:40.404Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:38:50.352Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:39:00.463Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:39:10.423Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:39:20.436Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:39:30.409Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:39:40.428Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:39:50.457Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:40:00.455Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:40:10.479Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:40:20.597Z"}
+{"level":"error","message":"Failed to fetch growth prediction: ","timestamp":"2026-04-05T14:40:20.606Z"}
+{"level":"error","message":"Failed to fetch risk matrix: ","timestamp":"2026-04-05T14:40:20.606Z"}
+{"level":"error","message":"Failed to fetch growth prediction: ","timestamp":"2026-04-05T14:40:20.611Z"}
+{"level":"error","message":"Failed to fetch risk matrix: ","timestamp":"2026-04-05T14:40:20.612Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:40:30.421Z"}
+{"level":"error","message":"Failed to fetch risk matrix: ","timestamp":"2026-04-05T14:40:39.485Z"}
+{"level":"error","message":"Failed to fetch growth prediction: ","timestamp":"2026-04-05T14:40:39.491Z"}
+{"level":"error","message":"Failed to fetch risk matrix: ","timestamp":"2026-04-05T14:40:39.493Z"}
+{"level":"error","message":"Failed to fetch growth prediction: ","timestamp":"2026-04-05T14:40:39.496Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:40:40.610Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:40:50.496Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:41:00.446Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:41:10.469Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:41:20.523Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:41:30.524Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:41:40.473Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:41:50.483Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:42:00.505Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:42:10.519Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:42:20.508Z"}
+{"level":"error","message":"Failed to fetch risk matrix: ","timestamp":"2026-04-05T14:42:34.958Z"}
+{"level":"error","message":"Automation startup error: getRiskScore is not a function","timestamp":"2026-04-05T14:43:08.353Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:43:10.973Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:43:20.987Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:43:21.425Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:43:24.152Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:43:25.733Z"}
+{"level":"error","message":"Failed to fetch growth prediction: ","timestamp":"2026-04-05T14:43:30.442Z"}
+{"level":"error","message":"Failed to fetch risk matrix: ","timestamp":"2026-04-05T14:43:30.444Z"}
+{"level":"error","message":"Failed to fetch growth prediction: ","timestamp":"2026-04-05T14:43:30.449Z"}
+{"level":"error","message":"Failed to fetch risk matrix: ","timestamp":"2026-04-05T14:43:30.449Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:43:31.074Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:43:41.464Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:43:43.655Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:43:51.103Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:44:00.747Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:44:10.723Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:44:20.731Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:44:30.577Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:44:40.887Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:44:50.718Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:45:00.741Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:45:10.778Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:45:20.781Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:45:30.719Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:45:40.854Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:45:50.810Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:46:00.730Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:46:10.748Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:46:20.869Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:46:30.642Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:46:40.633Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:46:50.695Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:47:00.576Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:47:10.617Z"}
+{"level":"error","message":"Failed to fetch risk matrix: ","timestamp":"2026-04-05T14:47:12.939Z"}
+{"level":"error","message":"Failed to fetch growth prediction: ","timestamp":"2026-04-05T14:47:12.942Z"}
+{"level":"error","message":"Failed to fetch risk matrix: ","timestamp":"2026-04-05T14:47:12.945Z"}
+{"level":"error","message":"Failed to fetch growth prediction: ","timestamp":"2026-04-05T14:47:12.947Z"}
+{"level":"error","message":"Failed to fetch growth prediction: ","timestamp":"2026-04-05T14:47:18.533Z"}
+{"level":"error","message":"Failed to fetch risk matrix: ","timestamp":"2026-04-05T14:47:18.534Z"}
+{"level":"error","message":"Failed to fetch growth prediction: ","timestamp":"2026-04-05T14:47:18.538Z"}
+{"level":"error","message":"Failed to fetch risk matrix: ","timestamp":"2026-04-05T14:47:18.539Z"}
+{"level":"error","message":"Failed to fetch growth prediction: ","timestamp":"2026-04-05T14:47:21.337Z"}
+{"level":"error","message":"Failed to fetch risk matrix: ","timestamp":"2026-04-05T14:47:21.342Z"}
+{"level":"error","message":"Failed to fetch growth prediction: ","timestamp":"2026-04-05T14:47:21.358Z"}
+{"level":"error","message":"Failed to fetch risk matrix: ","timestamp":"2026-04-05T14:47:21.361Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:47:26.219Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:47:30.920Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:47:41.078Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:47:51.105Z"}
+{"level":"error","message":"Failed to fetch risk matrix: ","timestamp":"2026-04-05T14:47:58.308Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:48:00.801Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:48:10.742Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:48:22.507Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:48:30.773Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:48:41.003Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:48:50.693Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:49:00.758Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:49:10.892Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:49:22.999Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:49:30.807Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:49:41.346Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:49:50.909Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:50:01.186Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:50:11.404Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:50:20.870Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:50:31.606Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:50:40.773Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:50:51.156Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:51:00.853Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:51:10.849Z"}
+{"level":"error","message":"Failed to fetch risk matrix: ","timestamp":"2026-04-05T14:51:16.776Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:51:21.821Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:51:32.669Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:51:40.695Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:51:50.813Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:52:01.055Z"}
+{"level":"error","message":"Automation 10s loop error: getRiskScore is not a function","timestamp":"2026-04-05T14:52:10.703Z"}
+{"level":"error","message":"Risk matrix failed: ","timestamp":"2026-04-05T14:52:35.419Z"}
+{"level":"error","message":"Kessler index failed: ","timestamp":"2026-04-05T14:52:38.552Z"}
+{"level":"error","message":"Orbital decay failed: ","timestamp":"2026-04-05T14:52:41.673Z"}
+{"level":"error","message":"Risk matrix failed: ","timestamp":"2026-04-05T14:53:52.193Z"}
+{"level":"error","message":"Risk matrix failed: ","timestamp":"2026-04-05T14:54:28.395Z"}
+{"level":"error","message":"Risk matrix failed: ","timestamp":"2026-04-05T14:55:50.492Z"}
+{"level":"error","message":"Risk matrix failed: ECONNREFUSED","timestamp":"2026-04-05T14:57:46.973Z"}
+{"level":"error","message":"Risk matrix failed: ECONNREFUSED","timestamp":"2026-04-05T14:58:48.418Z"}

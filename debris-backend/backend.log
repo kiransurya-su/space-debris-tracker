@@ -1,0 +1,544 @@
+[dotenv@17.3.1] injecting env (3) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+[32minfo[39m: Automation: Running initial TLE sweep on startup... {"timestamp":"2026-04-05T14:55:38.422Z"}
+[32minfo[39m: TLE: Starting global TLE fetch from Celestrak... {"timestamp":"2026-04-05T14:55:38.423Z"}
+[32minfo[39m: TLE: Loaded 52 satellites from local seed file {"timestamp":"2026-04-05T14:55:38.423Z"}
+[32minfo[39m: Server running on port 5001 {"timestamp":"2026-04-05T14:55:38.452Z"}
+MongoDB Connected
+[32minfo[39m: Automation: Running lively update (10s interval)... {"timestamp":"2026-04-05T14:55:40.010Z"}
+[32minfo[39m: TLE: Starting global TLE fetch from Celestrak... {"timestamp":"2026-04-05T14:55:40.010Z"}
+[32minfo[39m: TLE: Loaded 52 satellites from local seed file {"timestamp":"2026-04-05T14:55:40.011Z"}
+[32minfo[39m: TLE: Fetched 31 objects for group stations (SATELLITE) {"timestamp":"2026-04-05T14:55:40.275Z"}
+[32minfo[39m: New WebSocket client connected {"timestamp":"2026-04-05T14:55:40.537Z"}
+[32minfo[39m: TLE: Fetched 148 objects for group visual (SATELLITE) {"timestamp":"2026-04-05T14:55:41.075Z"}
+[32minfo[39m: TLE: Fetched 70 objects for group weather (SATELLITE) {"timestamp":"2026-04-05T14:55:41.781Z"}
+[33mwarn[39m: TLE: Failed to fetch group active: Request failed with status code 403 {"timestamp":"2026-04-05T14:55:42.219Z"}
+[32minfo[39m: TLE: Fetched 31 objects for group stations (SATELLITE) {"timestamp":"2026-04-05T14:55:42.477Z"}
+[32minfo[39m: TLE: Fetched 107 objects for group iridium-33-debris (DEBRIS) {"timestamp":"2026-04-05T14:55:42.691Z"}
+[32minfo[39m: TLE: Fetched 148 objects for group visual (SATELLITE) {"timestamp":"2026-04-05T14:55:43.280Z"}
+[32minfo[39m: TLE: Fetched 579 objects for group cosmos-2251-debris (DEBRIS) {"timestamp":"2026-04-05T14:55:43.586Z"}
+[32minfo[39m: TLE: Fetched 70 objects for group weather (SATELLITE) {"timestamp":"2026-04-05T14:55:43.776Z"}
+[33mwarn[39m: TLE: Failed to fetch group active: Request failed with status code 403 {"timestamp":"2026-04-05T14:55:44.283Z"}
+[32minfo[39m: TLE: Fetched 107 objects for group iridium-33-debris (DEBRIS) {"timestamp":"2026-04-05T14:55:44.730Z"}
+[32minfo[39m: TLE: Fetched 1861 objects for group fengyun-1c-debris (DEBRIS) {"timestamp":"2026-04-05T14:55:44.869Z"}
+[32minfo[39m: TLE: Fetched 4 objects for group cosmos-1408-debris (DEBRIS) {"timestamp":"2026-04-05T14:55:45.380Z"}
+[32minfo[39m: TLE: Fetched 579 objects for group cosmos-2251-debris (DEBRIS) {"timestamp":"2026-04-05T14:55:45.736Z"}
+[32minfo[39m: TLE: Successfully consolidated 2848 unique objects (Local + Live) {"timestamp":"2026-04-05T14:55:45.785Z"}
+Error updating satellites: Cannot read properties of null (reading 'position')
+[32minfo[39m: Automation: Initial TLE sweep complete. {"timestamp":"2026-04-05T14:55:46.672Z"}
+[33mwarn[39m: ML Service unavailable (), using fallback {"timestamp":"2026-04-05T14:55:46.760Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and POISK have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:55:46.763Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and ISS (NAUKA) have a collision risk of 84.72%! {"timestamp":"2026-04-05T14:55:46.765Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and PROGRESS-MS 32 have a collision risk of 84.30%! {"timestamp":"2026-04-05T14:55:46.766Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and SOYUZ-MS 28 have a collision risk of 83.75%! {"timestamp":"2026-04-05T14:55:46.767Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and CREW DRAGON 12 have a collision risk of 82.66%! {"timestamp":"2026-04-05T14:55:46.768Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and PROGRESS-MS 33 have a collision risk of 82.53%! {"timestamp":"2026-04-05T14:55:46.769Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and ISS (NAUKA) have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:55:46.769Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and PROGRESS-MS 32 have a collision risk of 84.44%! {"timestamp":"2026-04-05T14:55:46.770Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and SOYUZ-MS 28 have a collision risk of 83.89%! {"timestamp":"2026-04-05T14:55:46.771Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and CREW DRAGON 12 have a collision risk of 82.80%! {"timestamp":"2026-04-05T14:55:46.772Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and PROGRESS-MS 33 have a collision risk of 82.67%! {"timestamp":"2026-04-05T14:55:46.773Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (TIANHE) and CSS (WENTIAN) have a collision risk of 84.72%! {"timestamp":"2026-04-05T14:55:46.773Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (TIANHE) and CSS (MENGTIAN) have a collision risk of 84.58%! {"timestamp":"2026-04-05T14:55:46.774Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (TIANHE) and TIANZHOU-9 have a collision risk of 84.58%! {"timestamp":"2026-04-05T14:55:46.775Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (TIANHE) and SHENZHOU-22 have a collision risk of 83.88%! {"timestamp":"2026-04-05T14:55:46.775Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (NAUKA) and PROGRESS-MS 32 have a collision risk of 84.58%! {"timestamp":"2026-04-05T14:55:46.776Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (NAUKA) and SOYUZ-MS 28 have a collision risk of 84.03%! {"timestamp":"2026-04-05T14:55:46.777Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (NAUKA) and CREW DRAGON 12 have a collision risk of 82.93%! {"timestamp":"2026-04-05T14:55:46.777Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (NAUKA) and PROGRESS-MS 33 have a collision risk of 82.80%! {"timestamp":"2026-04-05T14:55:46.778Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (WENTIAN) and CSS (MENGTIAN) have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:55:46.779Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (WENTIAN) and TIANZHOU-9 have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:55:46.779Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (WENTIAN) and SHENZHOU-22 have a collision risk of 84.16%! {"timestamp":"2026-04-05T14:55:46.780Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (MENGTIAN) and TIANZHOU-9 have a collision risk of 85.00%! {"timestamp":"2026-04-05T14:55:46.781Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (MENGTIAN) and SHENZHOU-22 have a collision risk of 84.30%! {"timestamp":"2026-04-05T14:55:46.781Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 31 and DRAGON CRS-33 have a collision risk of 80.54%! {"timestamp":"2026-04-05T14:55:46.782Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 31 and CYGNUS NG-23 have a collision risk of 84.16%! {"timestamp":"2026-04-05T14:55:46.782Z"}
+[33mwarn[39m: HIGH RISK ALERT: TIANZHOU-9 and SHENZHOU-22 have a collision risk of 84.30%! {"timestamp":"2026-04-05T14:55:46.783Z"}
+[33mwarn[39m: HIGH RISK ALERT: DRAGON CRS-33 and CYGNUS NG-23 have a collision risk of 81.32%! {"timestamp":"2026-04-05T14:55:46.784Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 32 and SOYUZ-MS 28 have a collision risk of 84.44%! {"timestamp":"2026-04-05T14:55:46.784Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 32 and CREW DRAGON 12 have a collision risk of 83.34%! {"timestamp":"2026-04-05T14:55:46.785Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 32 and PROGRESS-MS 33 have a collision risk of 83.21%! {"timestamp":"2026-04-05T14:55:46.785Z"}
+[33mwarn[39m: HIGH RISK ALERT: SOYUZ-MS 28 and CREW DRAGON 12 have a collision risk of 83.89%! {"timestamp":"2026-04-05T14:55:46.786Z"}
+[33mwarn[39m: HIGH RISK ALERT: SOYUZ-MS 28 and PROGRESS-MS 33 have a collision risk of 83.75%! {"timestamp":"2026-04-05T14:55:46.787Z"}
+[33mwarn[39m: HIGH RISK ALERT: CREW DRAGON 12 and PROGRESS-MS 33 have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:55:46.788Z"}
+[32minfo[39m: Automation: Initial collision sweep complete. Found 48 events. {"timestamp":"2026-04-05T14:55:46.893Z"}
+[32minfo[39m: TLE: Fetched 1861 objects for group fengyun-1c-debris (DEBRIS) {"timestamp":"2026-04-05T14:55:46.917Z"}
+[32minfo[39m: TLE: Fetched 4 objects for group cosmos-1408-debris (DEBRIS) {"timestamp":"2026-04-05T14:55:47.313Z"}
+[32minfo[39m: GET /api/analytics/summary {"timestamp":"2026-04-05T14:55:47.535Z"}
+[32minfo[39m: GET /api/analytics/distribution {"timestamp":"2026-04-05T14:55:47.536Z"}
+[32minfo[39m: GET /api/analytics/risk-trend {"timestamp":"2026-04-05T14:55:47.537Z"}
+[32minfo[39m: GET /api/analytics/history?limit=50 {"timestamp":"2026-04-05T14:55:47.538Z"}
+[32minfo[39m: TLE: Successfully consolidated 2848 unique objects (Local + Live) {"timestamp":"2026-04-05T14:55:47.729Z"}
+Error updating satellites: Cannot read properties of null (reading 'position')
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and POISK have a collision risk of 85.00%! {"timestamp":"2026-04-05T14:55:48.285Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and ISS (NAUKA) have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:55:48.285Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and PROGRESS-MS 32 have a collision risk of 84.58%! {"timestamp":"2026-04-05T14:55:48.286Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and SOYUZ-MS 28 have a collision risk of 84.16%! {"timestamp":"2026-04-05T14:55:48.287Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and CREW DRAGON 12 have a collision risk of 83.48%! {"timestamp":"2026-04-05T14:55:48.287Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and PROGRESS-MS 33 have a collision risk of 83.48%! {"timestamp":"2026-04-05T14:55:48.288Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and ISS (NAUKA) have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:55:48.288Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and PROGRESS-MS 32 have a collision risk of 84.58%! {"timestamp":"2026-04-05T14:55:48.289Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and SOYUZ-MS 28 have a collision risk of 84.16%! {"timestamp":"2026-04-05T14:55:48.289Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and CREW DRAGON 12 have a collision risk of 83.48%! {"timestamp":"2026-04-05T14:55:48.290Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and PROGRESS-MS 33 have a collision risk of 83.48%! {"timestamp":"2026-04-05T14:55:48.291Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (TIANHE) and CSS (WENTIAN) have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:55:48.291Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (TIANHE) and CSS (MENGTIAN) have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:55:48.292Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (TIANHE) and TIANZHOU-9 have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:55:48.292Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (TIANHE) and SHENZHOU-22 have a collision risk of 84.44%! {"timestamp":"2026-04-05T14:55:48.293Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (NAUKA) and PROGRESS-MS 32 have a collision risk of 84.72%! {"timestamp":"2026-04-05T14:55:48.293Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (NAUKA) and SOYUZ-MS 28 have a collision risk of 84.30%! {"timestamp":"2026-04-05T14:55:48.294Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (NAUKA) and CREW DRAGON 12 have a collision risk of 83.62%! {"timestamp":"2026-04-05T14:55:48.294Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (NAUKA) and PROGRESS-MS 33 have a collision risk of 83.62%! {"timestamp":"2026-04-05T14:55:48.295Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (WENTIAN) and CSS (MENGTIAN) have a collision risk of 85.00%! {"timestamp":"2026-04-05T14:55:48.296Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (WENTIAN) and TIANZHOU-9 have a collision risk of 85.00%! {"timestamp":"2026-04-05T14:55:48.296Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (WENTIAN) and SHENZHOU-22 have a collision risk of 84.58%! {"timestamp":"2026-04-05T14:55:48.297Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (MENGTIAN) and TIANZHOU-9 have a collision risk of 85.00%! {"timestamp":"2026-04-05T14:55:48.297Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (MENGTIAN) and SHENZHOU-22 have a collision risk of 84.58%! {"timestamp":"2026-04-05T14:55:48.298Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 31 and DRAGON CRS-33 have a collision risk of 80.54%! {"timestamp":"2026-04-05T14:55:48.298Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 31 and CYGNUS NG-23 have a collision risk of 84.16%! {"timestamp":"2026-04-05T14:55:48.299Z"}
+[33mwarn[39m: HIGH RISK ALERT: TIANZHOU-9 and SHENZHOU-22 have a collision risk of 84.58%! {"timestamp":"2026-04-05T14:55:48.299Z"}
+[33mwarn[39m: HIGH RISK ALERT: DRAGON CRS-33 and CYGNUS NG-23 have a collision risk of 81.32%! {"timestamp":"2026-04-05T14:55:48.300Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 32 and SOYUZ-MS 28 have a collision risk of 84.58%! {"timestamp":"2026-04-05T14:55:48.300Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 32 and CREW DRAGON 12 have a collision risk of 83.89%! {"timestamp":"2026-04-05T14:55:48.301Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 32 and PROGRESS-MS 33 have a collision risk of 83.89%! {"timestamp":"2026-04-05T14:55:48.301Z"}
+[33mwarn[39m: HIGH RISK ALERT: SOYUZ-MS 28 and CREW DRAGON 12 have a collision risk of 84.30%! {"timestamp":"2026-04-05T14:55:48.302Z"}
+[33mwarn[39m: HIGH RISK ALERT: SOYUZ-MS 28 and PROGRESS-MS 33 have a collision risk of 84.30%! {"timestamp":"2026-04-05T14:55:48.303Z"}
+[33mwarn[39m: HIGH RISK ALERT: CREW DRAGON 12 and PROGRESS-MS 33 have a collision risk of 85.00%! {"timestamp":"2026-04-05T14:55:48.303Z"}
+[32minfo[39m: Automation: Collision check found 48 high-risk events. {"timestamp":"2026-04-05T14:55:48.399Z"}
+[32minfo[39m: Automation: Running lively update (10s interval)... {"timestamp":"2026-04-05T14:55:50.010Z"}
+[32minfo[39m: GET /api/analytics/prediction/risk-matrix {"timestamp":"2026-04-05T14:55:50.489Z"}
+[31merror[39m: Risk matrix failed:  {"timestamp":"2026-04-05T14:55:50.492Z"}
+Error updating satellites: Cannot read properties of null (reading 'position')
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and POISK have a collision risk of 85.00%! {"timestamp":"2026-04-05T14:55:50.609Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and ISS (NAUKA) have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:55:50.610Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and PROGRESS-MS 32 have a collision risk of 84.58%! {"timestamp":"2026-04-05T14:55:50.611Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and SOYUZ-MS 28 have a collision risk of 83.89%! {"timestamp":"2026-04-05T14:55:50.611Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and CREW DRAGON 12 have a collision risk of 82.93%! {"timestamp":"2026-04-05T14:55:50.612Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and PROGRESS-MS 33 have a collision risk of 82.93%! {"timestamp":"2026-04-05T14:55:50.612Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and ISS (NAUKA) have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:55:50.613Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and PROGRESS-MS 32 have a collision risk of 84.58%! {"timestamp":"2026-04-05T14:55:50.613Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and SOYUZ-MS 28 have a collision risk of 83.89%! {"timestamp":"2026-04-05T14:55:50.614Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and CREW DRAGON 12 have a collision risk of 82.93%! {"timestamp":"2026-04-05T14:55:50.615Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and PROGRESS-MS 33 have a collision risk of 82.93%! {"timestamp":"2026-04-05T14:55:50.615Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (TIANHE) and CSS (WENTIAN) have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:55:50.616Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (TIANHE) and CSS (MENGTIAN) have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:55:50.616Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (TIANHE) and TIANZHOU-9 have a collision risk of 84.72%! {"timestamp":"2026-04-05T14:55:50.617Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (TIANHE) and SHENZHOU-22 have a collision risk of 84.02%! {"timestamp":"2026-04-05T14:55:50.618Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (NAUKA) and PROGRESS-MS 32 have a collision risk of 84.72%! {"timestamp":"2026-04-05T14:55:50.618Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (NAUKA) and SOYUZ-MS 28 have a collision risk of 84.03%! {"timestamp":"2026-04-05T14:55:50.619Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (NAUKA) and CREW DRAGON 12 have a collision risk of 83.07%! {"timestamp":"2026-04-05T14:55:50.619Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (NAUKA) and PROGRESS-MS 33 have a collision risk of 83.07%! {"timestamp":"2026-04-05T14:55:50.620Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (WENTIAN) and CSS (MENGTIAN) have a collision risk of 85.00%! {"timestamp":"2026-04-05T14:55:50.620Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (WENTIAN) and TIANZHOU-9 have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:55:50.621Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (WENTIAN) and SHENZHOU-22 have a collision risk of 84.16%! {"timestamp":"2026-04-05T14:55:50.623Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (MENGTIAN) and TIANZHOU-9 have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:55:50.624Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (MENGTIAN) and SHENZHOU-22 have a collision risk of 84.16%! {"timestamp":"2026-04-05T14:55:50.624Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 31 and DRAGON CRS-33 have a collision risk of 80.54%! {"timestamp":"2026-04-05T14:55:50.625Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 31 and CYGNUS NG-23 have a collision risk of 84.16%! {"timestamp":"2026-04-05T14:55:50.625Z"}
+[33mwarn[39m: HIGH RISK ALERT: TIANZHOU-9 and SHENZHOU-22 have a collision risk of 84.30%! {"timestamp":"2026-04-05T14:55:50.626Z"}
+[33mwarn[39m: HIGH RISK ALERT: DRAGON CRS-33 and CYGNUS NG-23 have a collision risk of 81.32%! {"timestamp":"2026-04-05T14:55:50.626Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 32 and SOYUZ-MS 28 have a collision risk of 84.30%! {"timestamp":"2026-04-05T14:55:50.627Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 32 and CREW DRAGON 12 have a collision risk of 83.34%! {"timestamp":"2026-04-05T14:55:50.627Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 32 and PROGRESS-MS 33 have a collision risk of 83.34%! {"timestamp":"2026-04-05T14:55:50.628Z"}
+[33mwarn[39m: HIGH RISK ALERT: SOYUZ-MS 28 and CREW DRAGON 12 have a collision risk of 84.03%! {"timestamp":"2026-04-05T14:55:50.630Z"}
+[33mwarn[39m: HIGH RISK ALERT: SOYUZ-MS 28 and PROGRESS-MS 33 have a collision risk of 84.03%! {"timestamp":"2026-04-05T14:55:50.630Z"}
+[33mwarn[39m: HIGH RISK ALERT: CREW DRAGON 12 and PROGRESS-MS 33 have a collision risk of 85.00%! {"timestamp":"2026-04-05T14:55:50.631Z"}
+[32minfo[39m: Automation: Collision check found 48 high-risk events. {"timestamp":"2026-04-05T14:55:50.734Z"}
+[32minfo[39m: GET /api/analytics/summary {"timestamp":"2026-04-05T14:55:57.534Z"}
+[32minfo[39m: GET /api/analytics/distribution {"timestamp":"2026-04-05T14:55:57.538Z"}
+[32minfo[39m: GET /api/analytics/risk-trend {"timestamp":"2026-04-05T14:55:57.541Z"}
+[32minfo[39m: GET /api/analytics/history?limit=50 {"timestamp":"2026-04-05T14:55:57.544Z"}
+[32minfo[39m: Automation: Running lively update (10s interval)... {"timestamp":"2026-04-05T14:56:00.010Z"}
+Error updating satellites: Cannot read properties of null (reading 'position')
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and POISK have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:56:00.639Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and ISS (NAUKA) have a collision risk of 84.72%! {"timestamp":"2026-04-05T14:56:00.640Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and PROGRESS-MS 32 have a collision risk of 84.44%! {"timestamp":"2026-04-05T14:56:00.640Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and SOYUZ-MS 28 have a collision risk of 84.03%! {"timestamp":"2026-04-05T14:56:00.641Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and CREW DRAGON 12 have a collision risk of 83.07%! {"timestamp":"2026-04-05T14:56:00.642Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and PROGRESS-MS 33 have a collision risk of 82.94%! {"timestamp":"2026-04-05T14:56:00.642Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and ISS (NAUKA) have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:56:00.643Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and PROGRESS-MS 32 have a collision risk of 84.58%! {"timestamp":"2026-04-05T14:56:00.643Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and SOYUZ-MS 28 have a collision risk of 84.16%! {"timestamp":"2026-04-05T14:56:00.644Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and CREW DRAGON 12 have a collision risk of 83.20%! {"timestamp":"2026-04-05T14:56:00.645Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and PROGRESS-MS 33 have a collision risk of 83.07%! {"timestamp":"2026-04-05T14:56:00.645Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (TIANHE) and CSS (WENTIAN) have a collision risk of 84.72%! {"timestamp":"2026-04-05T14:56:00.646Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (TIANHE) and CSS (MENGTIAN) have a collision risk of 84.72%! {"timestamp":"2026-04-05T14:56:00.646Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (TIANHE) and TIANZHOU-9 have a collision risk of 84.58%! {"timestamp":"2026-04-05T14:56:00.647Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (TIANHE) and SHENZHOU-22 have a collision risk of 84.16%! {"timestamp":"2026-04-05T14:56:00.648Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (NAUKA) and PROGRESS-MS 32 have a collision risk of 84.72%! {"timestamp":"2026-04-05T14:56:00.648Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (NAUKA) and SOYUZ-MS 28 have a collision risk of 84.30%! {"timestamp":"2026-04-05T14:56:00.649Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (NAUKA) and CREW DRAGON 12 have a collision risk of 83.34%! {"timestamp":"2026-04-05T14:56:00.649Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (NAUKA) and PROGRESS-MS 33 have a collision risk of 83.21%! {"timestamp":"2026-04-05T14:56:00.650Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (WENTIAN) and CSS (MENGTIAN) have a collision risk of 85.00%! {"timestamp":"2026-04-05T14:56:00.650Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (WENTIAN) and TIANZHOU-9 have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:56:00.651Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (WENTIAN) and SHENZHOU-22 have a collision risk of 84.44%! {"timestamp":"2026-04-05T14:56:00.652Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (MENGTIAN) and TIANZHOU-9 have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:56:00.652Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (MENGTIAN) and SHENZHOU-22 have a collision risk of 84.44%! {"timestamp":"2026-04-05T14:56:00.653Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 31 and DRAGON CRS-33 have a collision risk of 80.54%! {"timestamp":"2026-04-05T14:56:00.654Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 31 and CYGNUS NG-23 have a collision risk of 84.16%! {"timestamp":"2026-04-05T14:56:00.654Z"}
+[33mwarn[39m: HIGH RISK ALERT: TIANZHOU-9 and SHENZHOU-22 have a collision risk of 84.58%! {"timestamp":"2026-04-05T14:56:00.655Z"}
+[33mwarn[39m: HIGH RISK ALERT: DRAGON CRS-33 and CYGNUS NG-23 have a collision risk of 81.32%! {"timestamp":"2026-04-05T14:56:00.655Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 32 and SOYUZ-MS 28 have a collision risk of 84.58%! {"timestamp":"2026-04-05T14:56:00.656Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 32 and CREW DRAGON 12 have a collision risk of 83.61%! {"timestamp":"2026-04-05T14:56:00.656Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 32 and PROGRESS-MS 33 have a collision risk of 83.48%! {"timestamp":"2026-04-05T14:56:00.657Z"}
+[33mwarn[39m: HIGH RISK ALERT: SOYUZ-MS 28 and CREW DRAGON 12 have a collision risk of 84.03%! {"timestamp":"2026-04-05T14:56:00.657Z"}
+[33mwarn[39m: HIGH RISK ALERT: SOYUZ-MS 28 and PROGRESS-MS 33 have a collision risk of 83.89%! {"timestamp":"2026-04-05T14:56:00.658Z"}
+[33mwarn[39m: HIGH RISK ALERT: CREW DRAGON 12 and PROGRESS-MS 33 have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:56:00.659Z"}
+[32minfo[39m: Automation: Collision check found 48 high-risk events. {"timestamp":"2026-04-05T14:56:00.764Z"}
+[32minfo[39m: GET /api/analytics/summary {"timestamp":"2026-04-05T14:56:07.533Z"}
+[32minfo[39m: GET /api/analytics/distribution {"timestamp":"2026-04-05T14:56:07.535Z"}
+[32minfo[39m: GET /api/analytics/risk-trend {"timestamp":"2026-04-05T14:56:07.537Z"}
+[32minfo[39m: GET /api/analytics/history?limit=50 {"timestamp":"2026-04-05T14:56:07.540Z"}
+[32minfo[39m: Automation: Running lively update (10s interval)... {"timestamp":"2026-04-05T14:56:10.009Z"}
+Error updating satellites: Cannot read properties of null (reading 'position')
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and POISK have a collision risk of 85.00%! {"timestamp":"2026-04-05T14:56:10.701Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and ISS (NAUKA) have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:56:10.702Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and PROGRESS-MS 32 have a collision risk of 84.58%! {"timestamp":"2026-04-05T14:56:10.703Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and SOYUZ-MS 28 have a collision risk of 84.16%! {"timestamp":"2026-04-05T14:56:10.703Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and CREW DRAGON 12 have a collision risk of 83.21%! {"timestamp":"2026-04-05T14:56:10.704Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and PROGRESS-MS 33 have a collision risk of 83.07%! {"timestamp":"2026-04-05T14:56:10.705Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and ISS (NAUKA) have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:56:10.705Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and PROGRESS-MS 32 have a collision risk of 84.58%! {"timestamp":"2026-04-05T14:56:10.706Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and SOYUZ-MS 28 have a collision risk of 84.16%! {"timestamp":"2026-04-05T14:56:10.707Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and CREW DRAGON 12 have a collision risk of 83.21%! {"timestamp":"2026-04-05T14:56:10.707Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and PROGRESS-MS 33 have a collision risk of 83.07%! {"timestamp":"2026-04-05T14:56:10.708Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (TIANHE) and CSS (WENTIAN) have a collision risk of 84.72%! {"timestamp":"2026-04-05T14:56:10.708Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (TIANHE) and CSS (MENGTIAN) have a collision risk of 84.72%! {"timestamp":"2026-04-05T14:56:10.709Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (TIANHE) and TIANZHOU-9 have a collision risk of 84.72%! {"timestamp":"2026-04-05T14:56:10.710Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (TIANHE) and SHENZHOU-22 have a collision risk of 84.16%! {"timestamp":"2026-04-05T14:56:10.710Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (NAUKA) and PROGRESS-MS 32 have a collision risk of 84.72%! {"timestamp":"2026-04-05T14:56:10.711Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (NAUKA) and SOYUZ-MS 28 have a collision risk of 84.30%! {"timestamp":"2026-04-05T14:56:10.711Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (NAUKA) and CREW DRAGON 12 have a collision risk of 83.34%! {"timestamp":"2026-04-05T14:56:10.712Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (NAUKA) and PROGRESS-MS 33 have a collision risk of 83.21%! {"timestamp":"2026-04-05T14:56:10.712Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (WENTIAN) and CSS (MENGTIAN) have a collision risk of 85.00%! {"timestamp":"2026-04-05T14:56:10.713Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (WENTIAN) and TIANZHOU-9 have a collision risk of 85.00%! {"timestamp":"2026-04-05T14:56:10.713Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (WENTIAN) and SHENZHOU-22 have a collision risk of 84.44%! {"timestamp":"2026-04-05T14:56:10.714Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (MENGTIAN) and TIANZHOU-9 have a collision risk of 85.00%! {"timestamp":"2026-04-05T14:56:10.715Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (MENGTIAN) and SHENZHOU-22 have a collision risk of 84.44%! {"timestamp":"2026-04-05T14:56:10.715Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 31 and DRAGON CRS-33 have a collision risk of 80.54%! {"timestamp":"2026-04-05T14:56:10.716Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 31 and CYGNUS NG-23 have a collision risk of 84.16%! {"timestamp":"2026-04-05T14:56:10.716Z"}
+[33mwarn[39m: HIGH RISK ALERT: TIANZHOU-9 and SHENZHOU-22 have a collision risk of 84.44%! {"timestamp":"2026-04-05T14:56:10.717Z"}
+[33mwarn[39m: HIGH RISK ALERT: DRAGON CRS-33 and CYGNUS NG-23 have a collision risk of 81.32%! {"timestamp":"2026-04-05T14:56:10.717Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 32 and SOYUZ-MS 28 have a collision risk of 84.58%! {"timestamp":"2026-04-05T14:56:10.718Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 32 and CREW DRAGON 12 have a collision risk of 83.61%! {"timestamp":"2026-04-05T14:56:10.718Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 32 and PROGRESS-MS 33 have a collision risk of 83.47%! {"timestamp":"2026-04-05T14:56:10.719Z"}
+[33mwarn[39m: HIGH RISK ALERT: SOYUZ-MS 28 and CREW DRAGON 12 have a collision risk of 84.03%! {"timestamp":"2026-04-05T14:56:10.719Z"}
+[33mwarn[39m: HIGH RISK ALERT: SOYUZ-MS 28 and PROGRESS-MS 33 have a collision risk of 83.89%! {"timestamp":"2026-04-05T14:56:10.721Z"}
+[33mwarn[39m: HIGH RISK ALERT: CREW DRAGON 12 and PROGRESS-MS 33 have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:56:10.722Z"}
+[32minfo[39m: Automation: Collision check found 48 high-risk events. {"timestamp":"2026-04-05T14:56:10.824Z"}
+[32minfo[39m: GET /api/analytics/summary {"timestamp":"2026-04-05T14:56:17.535Z"}
+[32minfo[39m: GET /api/analytics/distribution {"timestamp":"2026-04-05T14:56:17.538Z"}
+[32minfo[39m: GET /api/analytics/risk-trend {"timestamp":"2026-04-05T14:56:17.539Z"}
+[32minfo[39m: GET /api/analytics/history?limit=50 {"timestamp":"2026-04-05T14:56:17.542Z"}
+[32minfo[39m: Automation: Running lively update (10s interval)... {"timestamp":"2026-04-05T14:56:20.005Z"}
+Error updating satellites: Cannot read properties of null (reading 'position')
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and POISK have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:56:20.466Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and ISS (NAUKA) have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:56:20.466Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and PROGRESS-MS 32 have a collision risk of 84.72%! {"timestamp":"2026-04-05T14:56:20.467Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and SOYUZ-MS 28 have a collision risk of 84.44%! {"timestamp":"2026-04-05T14:56:20.468Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and CREW DRAGON 12 have a collision risk of 84.03%! {"timestamp":"2026-04-05T14:56:20.468Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and PROGRESS-MS 33 have a collision risk of 84.03%! {"timestamp":"2026-04-05T14:56:20.469Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and ISS (NAUKA) have a collision risk of 85.00%! {"timestamp":"2026-04-05T14:56:20.469Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and PROGRESS-MS 32 have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:56:20.470Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and SOYUZ-MS 28 have a collision risk of 84.58%! {"timestamp":"2026-04-05T14:56:20.471Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and CREW DRAGON 12 have a collision risk of 84.16%! {"timestamp":"2026-04-05T14:56:20.472Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and PROGRESS-MS 33 have a collision risk of 84.16%! {"timestamp":"2026-04-05T14:56:20.472Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (TIANHE) and CSS (WENTIAN) have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:56:20.473Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (TIANHE) and CSS (MENGTIAN) have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:56:20.473Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (TIANHE) and TIANZHOU-9 have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:56:20.474Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (TIANHE) and SHENZHOU-22 have a collision risk of 84.58%! {"timestamp":"2026-04-05T14:56:20.474Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (NAUKA) and PROGRESS-MS 32 have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:56:20.475Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (NAUKA) and SOYUZ-MS 28 have a collision risk of 84.58%! {"timestamp":"2026-04-05T14:56:20.476Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (NAUKA) and CREW DRAGON 12 have a collision risk of 84.16%! {"timestamp":"2026-04-05T14:56:20.476Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (NAUKA) and PROGRESS-MS 33 have a collision risk of 84.16%! {"timestamp":"2026-04-05T14:56:20.477Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (WENTIAN) and CSS (MENGTIAN) have a collision risk of 85.00%! {"timestamp":"2026-04-05T14:56:20.477Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (WENTIAN) and TIANZHOU-9 have a collision risk of 85.00%! {"timestamp":"2026-04-05T14:56:20.478Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (WENTIAN) and SHENZHOU-22 have a collision risk of 84.72%! {"timestamp":"2026-04-05T14:56:20.478Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (MENGTIAN) and TIANZHOU-9 have a collision risk of 85.00%! {"timestamp":"2026-04-05T14:56:20.479Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (MENGTIAN) and SHENZHOU-22 have a collision risk of 84.72%! {"timestamp":"2026-04-05T14:56:20.479Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 31 and DRAGON CRS-33 have a collision risk of 80.54%! {"timestamp":"2026-04-05T14:56:20.480Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 31 and CYGNUS NG-23 have a collision risk of 84.16%! {"timestamp":"2026-04-05T14:56:20.481Z"}
+[33mwarn[39m: HIGH RISK ALERT: TIANZHOU-9 and SHENZHOU-22 have a collision risk of 84.72%! {"timestamp":"2026-04-05T14:56:20.481Z"}
+[33mwarn[39m: HIGH RISK ALERT: DRAGON CRS-33 and CYGNUS NG-23 have a collision risk of 81.32%! {"timestamp":"2026-04-05T14:56:20.482Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 32 and SOYUZ-MS 28 have a collision risk of 84.72%! {"timestamp":"2026-04-05T14:56:20.482Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 32 and CREW DRAGON 12 have a collision risk of 84.30%! {"timestamp":"2026-04-05T14:56:20.483Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 32 and PROGRESS-MS 33 have a collision risk of 84.30%! {"timestamp":"2026-04-05T14:56:20.483Z"}
+[33mwarn[39m: HIGH RISK ALERT: SOYUZ-MS 28 and CREW DRAGON 12 have a collision risk of 84.58%! {"timestamp":"2026-04-05T14:56:20.484Z"}
+[33mwarn[39m: HIGH RISK ALERT: SOYUZ-MS 28 and PROGRESS-MS 33 have a collision risk of 84.58%! {"timestamp":"2026-04-05T14:56:20.484Z"}
+[33mwarn[39m: HIGH RISK ALERT: CREW DRAGON 12 and PROGRESS-MS 33 have a collision risk of 85.00%! {"timestamp":"2026-04-05T14:56:20.485Z"}
+[32minfo[39m: Automation: Collision check found 48 high-risk events. {"timestamp":"2026-04-05T14:56:20.579Z"}
+[32minfo[39m: GET /api/analytics/summary {"timestamp":"2026-04-05T14:56:27.534Z"}
+[32minfo[39m: GET /api/analytics/distribution {"timestamp":"2026-04-05T14:56:27.536Z"}
+[32minfo[39m: GET /api/analytics/risk-trend {"timestamp":"2026-04-05T14:56:27.537Z"}
+[32minfo[39m: GET /api/analytics/history?limit=50 {"timestamp":"2026-04-05T14:56:27.540Z"}
+[32minfo[39m: Automation: Running lively update (10s interval)... {"timestamp":"2026-04-05T14:56:30.009Z"}
+Error updating satellites: Cannot read properties of null (reading 'position')
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and POISK have a collision risk of 85.00%! {"timestamp":"2026-04-05T14:56:30.649Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and ISS (NAUKA) have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:56:30.649Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and PROGRESS-MS 32 have a collision risk of 84.58%! {"timestamp":"2026-04-05T14:56:30.650Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and SOYUZ-MS 28 have a collision risk of 84.16%! {"timestamp":"2026-04-05T14:56:30.651Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and CREW DRAGON 12 have a collision risk of 83.21%! {"timestamp":"2026-04-05T14:56:30.651Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and PROGRESS-MS 33 have a collision risk of 83.21%! {"timestamp":"2026-04-05T14:56:30.652Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and ISS (NAUKA) have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:56:30.653Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and PROGRESS-MS 32 have a collision risk of 84.58%! {"timestamp":"2026-04-05T14:56:30.653Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and SOYUZ-MS 28 have a collision risk of 84.16%! {"timestamp":"2026-04-05T14:56:30.654Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and CREW DRAGON 12 have a collision risk of 83.21%! {"timestamp":"2026-04-05T14:56:30.654Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and PROGRESS-MS 33 have a collision risk of 83.21%! {"timestamp":"2026-04-05T14:56:30.655Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (TIANHE) and CSS (WENTIAN) have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:56:30.655Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (TIANHE) and CSS (MENGTIAN) have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:56:30.656Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (TIANHE) and TIANZHOU-9 have a collision risk of 84.72%! {"timestamp":"2026-04-05T14:56:30.656Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (TIANHE) and SHENZHOU-22 have a collision risk of 84.30%! {"timestamp":"2026-04-05T14:56:30.657Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (NAUKA) and PROGRESS-MS 32 have a collision risk of 84.72%! {"timestamp":"2026-04-05T14:56:30.657Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (NAUKA) and SOYUZ-MS 28 have a collision risk of 84.30%! {"timestamp":"2026-04-05T14:56:30.658Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (NAUKA) and CREW DRAGON 12 have a collision risk of 83.34%! {"timestamp":"2026-04-05T14:56:30.658Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (NAUKA) and PROGRESS-MS 33 have a collision risk of 83.34%! {"timestamp":"2026-04-05T14:56:30.659Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (WENTIAN) and CSS (MENGTIAN) have a collision risk of 85.00%! {"timestamp":"2026-04-05T14:56:30.660Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (WENTIAN) and TIANZHOU-9 have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:56:30.660Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (WENTIAN) and SHENZHOU-22 have a collision risk of 84.44%! {"timestamp":"2026-04-05T14:56:30.661Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (MENGTIAN) and TIANZHOU-9 have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:56:30.661Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (MENGTIAN) and SHENZHOU-22 have a collision risk of 84.44%! {"timestamp":"2026-04-05T14:56:30.661Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 31 and DRAGON CRS-33 have a collision risk of 80.54%! {"timestamp":"2026-04-05T14:56:30.662Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 31 and CYGNUS NG-23 have a collision risk of 84.16%! {"timestamp":"2026-04-05T14:56:30.662Z"}
+[33mwarn[39m: HIGH RISK ALERT: TIANZHOU-9 and SHENZHOU-22 have a collision risk of 84.58%! {"timestamp":"2026-04-05T14:56:30.663Z"}
+[33mwarn[39m: HIGH RISK ALERT: DRAGON CRS-33 and CYGNUS NG-23 have a collision risk of 81.32%! {"timestamp":"2026-04-05T14:56:30.663Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 32 and SOYUZ-MS 28 have a collision risk of 84.58%! {"timestamp":"2026-04-05T14:56:30.664Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 32 and CREW DRAGON 12 have a collision risk of 83.61%! {"timestamp":"2026-04-05T14:56:30.664Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 32 and PROGRESS-MS 33 have a collision risk of 83.61%! {"timestamp":"2026-04-05T14:56:30.665Z"}
+[33mwarn[39m: HIGH RISK ALERT: SOYUZ-MS 28 and CREW DRAGON 12 have a collision risk of 84.03%! {"timestamp":"2026-04-05T14:56:30.665Z"}
+[33mwarn[39m: HIGH RISK ALERT: SOYUZ-MS 28 and PROGRESS-MS 33 have a collision risk of 84.03%! {"timestamp":"2026-04-05T14:56:30.666Z"}
+[33mwarn[39m: HIGH RISK ALERT: CREW DRAGON 12 and PROGRESS-MS 33 have a collision risk of 85.00%! {"timestamp":"2026-04-05T14:56:30.666Z"}
+[32minfo[39m: Automation: Collision check found 48 high-risk events. {"timestamp":"2026-04-05T14:56:30.760Z"}
+[32minfo[39m: GET /api/analytics/summary {"timestamp":"2026-04-05T14:56:37.538Z"}
+[32minfo[39m: GET /api/analytics/distribution {"timestamp":"2026-04-05T14:56:37.540Z"}
+[32minfo[39m: GET /api/analytics/risk-trend {"timestamp":"2026-04-05T14:56:37.542Z"}
+[32minfo[39m: GET /api/analytics/history?limit=50 {"timestamp":"2026-04-05T14:56:37.545Z"}
+[32minfo[39m: Automation: Running lively update (10s interval)... {"timestamp":"2026-04-05T14:56:40.010Z"}
+Error updating satellites: Cannot read properties of null (reading 'position')
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and POISK have a collision risk of 85.00%! {"timestamp":"2026-04-05T14:56:40.571Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and ISS (NAUKA) have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:56:40.572Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and PROGRESS-MS 32 have a collision risk of 84.58%! {"timestamp":"2026-04-05T14:56:40.573Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and SOYUZ-MS 28 have a collision risk of 84.16%! {"timestamp":"2026-04-05T14:56:40.573Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and CREW DRAGON 12 have a collision risk of 83.21%! {"timestamp":"2026-04-05T14:56:40.574Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and PROGRESS-MS 33 have a collision risk of 83.21%! {"timestamp":"2026-04-05T14:56:40.574Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and ISS (NAUKA) have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:56:40.575Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and PROGRESS-MS 32 have a collision risk of 84.58%! {"timestamp":"2026-04-05T14:56:40.576Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and SOYUZ-MS 28 have a collision risk of 84.16%! {"timestamp":"2026-04-05T14:56:40.576Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and CREW DRAGON 12 have a collision risk of 83.21%! {"timestamp":"2026-04-05T14:56:40.577Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and PROGRESS-MS 33 have a collision risk of 83.21%! {"timestamp":"2026-04-05T14:56:40.577Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (TIANHE) and CSS (WENTIAN) have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:56:40.578Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (TIANHE) and CSS (MENGTIAN) have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:56:40.578Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (TIANHE) and TIANZHOU-9 have a collision risk of 84.72%! {"timestamp":"2026-04-05T14:56:40.579Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (TIANHE) and SHENZHOU-22 have a collision risk of 84.30%! {"timestamp":"2026-04-05T14:56:40.579Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (NAUKA) and PROGRESS-MS 32 have a collision risk of 84.72%! {"timestamp":"2026-04-05T14:56:40.580Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (NAUKA) and SOYUZ-MS 28 have a collision risk of 84.30%! {"timestamp":"2026-04-05T14:56:40.580Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (NAUKA) and CREW DRAGON 12 have a collision risk of 83.34%! {"timestamp":"2026-04-05T14:56:40.581Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (NAUKA) and PROGRESS-MS 33 have a collision risk of 83.34%! {"timestamp":"2026-04-05T14:56:40.581Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (WENTIAN) and CSS (MENGTIAN) have a collision risk of 85.00%! {"timestamp":"2026-04-05T14:56:40.582Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (WENTIAN) and TIANZHOU-9 have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:56:40.582Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (WENTIAN) and SHENZHOU-22 have a collision risk of 84.44%! {"timestamp":"2026-04-05T14:56:40.583Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (MENGTIAN) and TIANZHOU-9 have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:56:40.584Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (MENGTIAN) and SHENZHOU-22 have a collision risk of 84.44%! {"timestamp":"2026-04-05T14:56:40.584Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 31 and DRAGON CRS-33 have a collision risk of 80.54%! {"timestamp":"2026-04-05T14:56:40.584Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 31 and CYGNUS NG-23 have a collision risk of 84.16%! {"timestamp":"2026-04-05T14:56:40.585Z"}
+[33mwarn[39m: HIGH RISK ALERT: TIANZHOU-9 and SHENZHOU-22 have a collision risk of 84.58%! {"timestamp":"2026-04-05T14:56:40.585Z"}
+[33mwarn[39m: HIGH RISK ALERT: DRAGON CRS-33 and CYGNUS NG-23 have a collision risk of 81.32%! {"timestamp":"2026-04-05T14:56:40.586Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 32 and SOYUZ-MS 28 have a collision risk of 84.58%! {"timestamp":"2026-04-05T14:56:40.586Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 32 and CREW DRAGON 12 have a collision risk of 83.62%! {"timestamp":"2026-04-05T14:56:40.587Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 32 and PROGRESS-MS 33 have a collision risk of 83.62%! {"timestamp":"2026-04-05T14:56:40.587Z"}
+[33mwarn[39m: HIGH RISK ALERT: SOYUZ-MS 28 and CREW DRAGON 12 have a collision risk of 84.03%! {"timestamp":"2026-04-05T14:56:40.588Z"}
+[33mwarn[39m: HIGH RISK ALERT: SOYUZ-MS 28 and PROGRESS-MS 33 have a collision risk of 84.03%! {"timestamp":"2026-04-05T14:56:40.589Z"}
+[33mwarn[39m: HIGH RISK ALERT: CREW DRAGON 12 and PROGRESS-MS 33 have a collision risk of 85.00%! {"timestamp":"2026-04-05T14:56:40.589Z"}
+[32minfo[39m: Automation: Collision check found 48 high-risk events. {"timestamp":"2026-04-05T14:56:40.686Z"}
+[32minfo[39m: GET /api/analytics/summary {"timestamp":"2026-04-05T14:56:47.534Z"}
+[32minfo[39m: GET /api/analytics/distribution {"timestamp":"2026-04-05T14:56:47.536Z"}
+[32minfo[39m: GET /api/analytics/risk-trend {"timestamp":"2026-04-05T14:56:47.538Z"}
+[32minfo[39m: GET /api/analytics/history?limit=50 {"timestamp":"2026-04-05T14:56:47.541Z"}
+[32minfo[39m: Automation: Running lively update (10s interval)... {"timestamp":"2026-04-05T14:56:50.010Z"}
+Error updating satellites: Cannot read properties of null (reading 'position')
+[33mwarn[39m: ML Service unavailable (), using fallback {"timestamp":"2026-04-05T14:56:50.805Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and POISK have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:56:50.806Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and ISS (NAUKA) have a collision risk of 84.72%! {"timestamp":"2026-04-05T14:56:50.807Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and PROGRESS-MS 32 have a collision risk of 84.30%! {"timestamp":"2026-04-05T14:56:50.807Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and SOYUZ-MS 28 have a collision risk of 83.89%! {"timestamp":"2026-04-05T14:56:50.808Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and CREW DRAGON 12 have a collision risk of 82.93%! {"timestamp":"2026-04-05T14:56:50.809Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and PROGRESS-MS 33 have a collision risk of 82.93%! {"timestamp":"2026-04-05T14:56:50.809Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and ISS (NAUKA) have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:56:50.810Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and PROGRESS-MS 32 have a collision risk of 84.44%! {"timestamp":"2026-04-05T14:56:50.810Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and SOYUZ-MS 28 have a collision risk of 84.03%! {"timestamp":"2026-04-05T14:56:50.811Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and CREW DRAGON 12 have a collision risk of 83.07%! {"timestamp":"2026-04-05T14:56:50.811Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and PROGRESS-MS 33 have a collision risk of 83.07%! {"timestamp":"2026-04-05T14:56:50.812Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (TIANHE) and CSS (WENTIAN) have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:56:50.812Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (TIANHE) and CSS (MENGTIAN) have a collision risk of 84.72%! {"timestamp":"2026-04-05T14:56:50.813Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (TIANHE) and TIANZHOU-9 have a collision risk of 84.72%! {"timestamp":"2026-04-05T14:56:50.813Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (TIANHE) and SHENZHOU-22 have a collision risk of 84.30%! {"timestamp":"2026-04-05T14:56:50.814Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (NAUKA) and PROGRESS-MS 32 have a collision risk of 84.58%! {"timestamp":"2026-04-05T14:56:50.815Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (NAUKA) and SOYUZ-MS 28 have a collision risk of 84.16%! {"timestamp":"2026-04-05T14:56:50.815Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (NAUKA) and CREW DRAGON 12 have a collision risk of 83.21%! {"timestamp":"2026-04-05T14:56:50.816Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (NAUKA) and PROGRESS-MS 33 have a collision risk of 83.21%! {"timestamp":"2026-04-05T14:56:50.816Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (WENTIAN) and CSS (MENGTIAN) have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:56:50.817Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (WENTIAN) and TIANZHOU-9 have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:56:50.821Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (WENTIAN) and SHENZHOU-22 have a collision risk of 84.44%! {"timestamp":"2026-04-05T14:56:50.823Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (MENGTIAN) and TIANZHOU-9 have a collision risk of 85.00%! {"timestamp":"2026-04-05T14:56:50.823Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (MENGTIAN) and SHENZHOU-22 have a collision risk of 84.58%! {"timestamp":"2026-04-05T14:56:50.824Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 31 and DRAGON CRS-33 have a collision risk of 80.54%! {"timestamp":"2026-04-05T14:56:50.824Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 31 and CYGNUS NG-23 have a collision risk of 84.16%! {"timestamp":"2026-04-05T14:56:50.825Z"}
+[33mwarn[39m: HIGH RISK ALERT: TIANZHOU-9 and SHENZHOU-22 have a collision risk of 84.58%! {"timestamp":"2026-04-05T14:56:50.825Z"}
+[33mwarn[39m: HIGH RISK ALERT: DRAGON CRS-33 and CYGNUS NG-23 have a collision risk of 81.32%! {"timestamp":"2026-04-05T14:56:50.826Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 32 and SOYUZ-MS 28 have a collision risk of 84.58%! {"timestamp":"2026-04-05T14:56:50.827Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 32 and CREW DRAGON 12 have a collision risk of 83.62%! {"timestamp":"2026-04-05T14:56:50.827Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 32 and PROGRESS-MS 33 have a collision risk of 83.62%! {"timestamp":"2026-04-05T14:56:50.828Z"}
+[33mwarn[39m: HIGH RISK ALERT: SOYUZ-MS 28 and CREW DRAGON 12 have a collision risk of 84.03%! {"timestamp":"2026-04-05T14:56:50.828Z"}
+[33mwarn[39m: HIGH RISK ALERT: SOYUZ-MS 28 and PROGRESS-MS 33 have a collision risk of 84.03%! {"timestamp":"2026-04-05T14:56:50.829Z"}
+[33mwarn[39m: HIGH RISK ALERT: CREW DRAGON 12 and PROGRESS-MS 33 have a collision risk of 85.00%! {"timestamp":"2026-04-05T14:56:50.829Z"}
+[32minfo[39m: Automation: Collision check found 48 high-risk events. {"timestamp":"2026-04-05T14:56:50.936Z"}
+[32minfo[39m: Automation: Running lively update (10s interval)... {"timestamp":"2026-04-05T14:57:00.009Z"}
+Error updating satellites: Cannot read properties of null (reading 'position')
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and POISK have a collision risk of 85.00%! {"timestamp":"2026-04-05T14:57:00.735Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and ISS (NAUKA) have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:57:00.737Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and PROGRESS-MS 32 have a collision risk of 84.44%! {"timestamp":"2026-04-05T14:57:00.738Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and SOYUZ-MS 28 have a collision risk of 83.89%! {"timestamp":"2026-04-05T14:57:00.739Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and CREW DRAGON 12 have a collision risk of 82.93%! {"timestamp":"2026-04-05T14:57:00.739Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and PROGRESS-MS 33 have a collision risk of 82.93%! {"timestamp":"2026-04-05T14:57:00.740Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and ISS (NAUKA) have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:57:00.741Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and PROGRESS-MS 32 have a collision risk of 84.44%! {"timestamp":"2026-04-05T14:57:00.741Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and SOYUZ-MS 28 have a collision risk of 83.89%! {"timestamp":"2026-04-05T14:57:00.742Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and CREW DRAGON 12 have a collision risk of 82.93%! {"timestamp":"2026-04-05T14:57:00.742Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and PROGRESS-MS 33 have a collision risk of 82.93%! {"timestamp":"2026-04-05T14:57:00.743Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (TIANHE) and CSS (WENTIAN) have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:57:00.743Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (TIANHE) and CSS (MENGTIAN) have a collision risk of 84.72%! {"timestamp":"2026-04-05T14:57:00.744Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (TIANHE) and TIANZHOU-9 have a collision risk of 84.72%! {"timestamp":"2026-04-05T14:57:00.744Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (TIANHE) and SHENZHOU-22 have a collision risk of 84.16%! {"timestamp":"2026-04-05T14:57:00.745Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (NAUKA) and PROGRESS-MS 32 have a collision risk of 84.58%! {"timestamp":"2026-04-05T14:57:00.745Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (NAUKA) and SOYUZ-MS 28 have a collision risk of 84.03%! {"timestamp":"2026-04-05T14:57:00.746Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (NAUKA) and CREW DRAGON 12 have a collision risk of 83.07%! {"timestamp":"2026-04-05T14:57:00.746Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (NAUKA) and PROGRESS-MS 33 have a collision risk of 83.07%! {"timestamp":"2026-04-05T14:57:00.747Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (WENTIAN) and CSS (MENGTIAN) have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:57:00.748Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (WENTIAN) and TIANZHOU-9 have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:57:00.748Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (WENTIAN) and SHENZHOU-22 have a collision risk of 84.30%! {"timestamp":"2026-04-05T14:57:00.749Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (MENGTIAN) and TIANZHOU-9 have a collision risk of 85.00%! {"timestamp":"2026-04-05T14:57:00.749Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (MENGTIAN) and SHENZHOU-22 have a collision risk of 84.44%! {"timestamp":"2026-04-05T14:57:00.750Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 31 and DRAGON CRS-33 have a collision risk of 80.54%! {"timestamp":"2026-04-05T14:57:00.751Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 31 and CYGNUS NG-23 have a collision risk of 84.16%! {"timestamp":"2026-04-05T14:57:00.751Z"}
+[33mwarn[39m: HIGH RISK ALERT: TIANZHOU-9 and SHENZHOU-22 have a collision risk of 84.44%! {"timestamp":"2026-04-05T14:57:00.752Z"}
+[33mwarn[39m: HIGH RISK ALERT: DRAGON CRS-33 and CYGNUS NG-23 have a collision risk of 81.32%! {"timestamp":"2026-04-05T14:57:00.752Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 32 and SOYUZ-MS 28 have a collision risk of 84.44%! {"timestamp":"2026-04-05T14:57:00.753Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 32 and CREW DRAGON 12 have a collision risk of 83.47%! {"timestamp":"2026-04-05T14:57:00.753Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 32 and PROGRESS-MS 33 have a collision risk of 83.47%! {"timestamp":"2026-04-05T14:57:00.754Z"}
+[33mwarn[39m: HIGH RISK ALERT: SOYUZ-MS 28 and CREW DRAGON 12 have a collision risk of 84.03%! {"timestamp":"2026-04-05T14:57:00.754Z"}
+[33mwarn[39m: HIGH RISK ALERT: SOYUZ-MS 28 and PROGRESS-MS 33 have a collision risk of 84.03%! {"timestamp":"2026-04-05T14:57:00.755Z"}
+[33mwarn[39m: HIGH RISK ALERT: CREW DRAGON 12 and PROGRESS-MS 33 have a collision risk of 85.00%! {"timestamp":"2026-04-05T14:57:00.755Z"}
+[32minfo[39m: Automation: Collision check found 48 high-risk events. {"timestamp":"2026-04-05T14:57:00.866Z"}
+[32minfo[39m: Automation: Running lively update (10s interval)... {"timestamp":"2026-04-05T14:57:10.008Z"}
+Error updating satellites: Cannot read properties of null (reading 'position')
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and POISK have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:57:10.760Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and ISS (NAUKA) have a collision risk of 84.72%! {"timestamp":"2026-04-05T14:57:10.763Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and PROGRESS-MS 32 have a collision risk of 84.44%! {"timestamp":"2026-04-05T14:57:10.764Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and SOYUZ-MS 28 have a collision risk of 83.75%! {"timestamp":"2026-04-05T14:57:10.765Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and CREW DRAGON 12 have a collision risk of 82.66%! {"timestamp":"2026-04-05T14:57:10.765Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and PROGRESS-MS 33 have a collision risk of 82.53%! {"timestamp":"2026-04-05T14:57:10.766Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and ISS (NAUKA) have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:57:10.766Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and PROGRESS-MS 32 have a collision risk of 84.58%! {"timestamp":"2026-04-05T14:57:10.767Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and SOYUZ-MS 28 have a collision risk of 83.89%! {"timestamp":"2026-04-05T14:57:10.768Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and CREW DRAGON 12 have a collision risk of 82.80%! {"timestamp":"2026-04-05T14:57:10.768Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and PROGRESS-MS 33 have a collision risk of 82.66%! {"timestamp":"2026-04-05T14:57:10.769Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (TIANHE) and CSS (WENTIAN) have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:57:10.769Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (TIANHE) and CSS (MENGTIAN) have a collision risk of 84.72%! {"timestamp":"2026-04-05T14:57:10.770Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (TIANHE) and TIANZHOU-9 have a collision risk of 84.72%! {"timestamp":"2026-04-05T14:57:10.770Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (TIANHE) and SHENZHOU-22 have a collision risk of 84.02%! {"timestamp":"2026-04-05T14:57:10.771Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (NAUKA) and PROGRESS-MS 32 have a collision risk of 84.72%! {"timestamp":"2026-04-05T14:57:10.772Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (NAUKA) and SOYUZ-MS 28 have a collision risk of 84.03%! {"timestamp":"2026-04-05T14:57:10.772Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (NAUKA) and CREW DRAGON 12 have a collision risk of 82.93%! {"timestamp":"2026-04-05T14:57:10.773Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (NAUKA) and PROGRESS-MS 33 have a collision risk of 82.80%! {"timestamp":"2026-04-05T14:57:10.773Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (WENTIAN) and CSS (MENGTIAN) have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:57:10.774Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (WENTIAN) and TIANZHOU-9 have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:57:10.774Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (WENTIAN) and SHENZHOU-22 have a collision risk of 84.16%! {"timestamp":"2026-04-05T14:57:10.775Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (MENGTIAN) and TIANZHOU-9 have a collision risk of 85.00%! {"timestamp":"2026-04-05T14:57:10.775Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (MENGTIAN) and SHENZHOU-22 have a collision risk of 84.30%! {"timestamp":"2026-04-05T14:57:10.776Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 31 and DRAGON CRS-33 have a collision risk of 80.54%! {"timestamp":"2026-04-05T14:57:10.776Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 31 and CYGNUS NG-23 have a collision risk of 84.16%! {"timestamp":"2026-04-05T14:57:10.777Z"}
+[33mwarn[39m: HIGH RISK ALERT: TIANZHOU-9 and SHENZHOU-22 have a collision risk of 84.30%! {"timestamp":"2026-04-05T14:57:10.777Z"}
+[33mwarn[39m: HIGH RISK ALERT: DRAGON CRS-33 and CYGNUS NG-23 have a collision risk of 81.32%! {"timestamp":"2026-04-05T14:57:10.778Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 32 and SOYUZ-MS 28 have a collision risk of 84.30%! {"timestamp":"2026-04-05T14:57:10.778Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 32 and CREW DRAGON 12 have a collision risk of 83.21%! {"timestamp":"2026-04-05T14:57:10.779Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 32 and PROGRESS-MS 33 have a collision risk of 83.07%! {"timestamp":"2026-04-05T14:57:10.779Z"}
+[33mwarn[39m: HIGH RISK ALERT: SOYUZ-MS 28 and CREW DRAGON 12 have a collision risk of 83.89%! {"timestamp":"2026-04-05T14:57:10.780Z"}
+[33mwarn[39m: HIGH RISK ALERT: SOYUZ-MS 28 and PROGRESS-MS 33 have a collision risk of 83.75%! {"timestamp":"2026-04-05T14:57:10.781Z"}
+[33mwarn[39m: HIGH RISK ALERT: CREW DRAGON 12 and PROGRESS-MS 33 have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:57:10.781Z"}
+[32minfo[39m: Automation: Collision check found 48 high-risk events. {"timestamp":"2026-04-05T14:57:10.890Z"}
+[32minfo[39m: Automation: Running lively update (10s interval)... {"timestamp":"2026-04-05T14:57:20.010Z"}
+Error updating satellites: Cannot read properties of null (reading 'position')
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and POISK have a collision risk of 85.00%! {"timestamp":"2026-04-05T14:57:20.761Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and ISS (NAUKA) have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:57:20.762Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and PROGRESS-MS 32 have a collision risk of 84.44%! {"timestamp":"2026-04-05T14:57:20.763Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and SOYUZ-MS 28 have a collision risk of 83.89%! {"timestamp":"2026-04-05T14:57:20.763Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and CREW DRAGON 12 have a collision risk of 82.80%! {"timestamp":"2026-04-05T14:57:20.764Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and PROGRESS-MS 33 have a collision risk of 82.80%! {"timestamp":"2026-04-05T14:57:20.765Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and ISS (NAUKA) have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:57:20.765Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and PROGRESS-MS 32 have a collision risk of 84.44%! {"timestamp":"2026-04-05T14:57:20.766Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and SOYUZ-MS 28 have a collision risk of 83.89%! {"timestamp":"2026-04-05T14:57:20.766Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and CREW DRAGON 12 have a collision risk of 82.80%! {"timestamp":"2026-04-05T14:57:20.767Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and PROGRESS-MS 33 have a collision risk of 82.80%! {"timestamp":"2026-04-05T14:57:20.767Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (TIANHE) and CSS (WENTIAN) have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:57:20.768Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (TIANHE) and CSS (MENGTIAN) have a collision risk of 84.72%! {"timestamp":"2026-04-05T14:57:20.768Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (TIANHE) and TIANZHOU-9 have a collision risk of 84.72%! {"timestamp":"2026-04-05T14:57:20.770Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (TIANHE) and SHENZHOU-22 have a collision risk of 84.02%! {"timestamp":"2026-04-05T14:57:20.770Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (NAUKA) and PROGRESS-MS 32 have a collision risk of 84.58%! {"timestamp":"2026-04-05T14:57:20.771Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (NAUKA) and SOYUZ-MS 28 have a collision risk of 84.03%! {"timestamp":"2026-04-05T14:57:20.771Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (NAUKA) and CREW DRAGON 12 have a collision risk of 82.93%! {"timestamp":"2026-04-05T14:57:20.772Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (NAUKA) and PROGRESS-MS 33 have a collision risk of 82.93%! {"timestamp":"2026-04-05T14:57:20.773Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (WENTIAN) and CSS (MENGTIAN) have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:57:20.773Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (WENTIAN) and TIANZHOU-9 have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:57:20.774Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (WENTIAN) and SHENZHOU-22 have a collision risk of 84.16%! {"timestamp":"2026-04-05T14:57:20.774Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (MENGTIAN) and TIANZHOU-9 have a collision risk of 85.00%! {"timestamp":"2026-04-05T14:57:20.775Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (MENGTIAN) and SHENZHOU-22 have a collision risk of 84.30%! {"timestamp":"2026-04-05T14:57:20.775Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 31 and DRAGON CRS-33 have a collision risk of 80.54%! {"timestamp":"2026-04-05T14:57:20.776Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 31 and CYGNUS NG-23 have a collision risk of 84.16%! {"timestamp":"2026-04-05T14:57:20.777Z"}
+[33mwarn[39m: HIGH RISK ALERT: TIANZHOU-9 and SHENZHOU-22 have a collision risk of 84.30%! {"timestamp":"2026-04-05T14:57:20.777Z"}
+[33mwarn[39m: HIGH RISK ALERT: DRAGON CRS-33 and CYGNUS NG-23 have a collision risk of 81.32%! {"timestamp":"2026-04-05T14:57:20.778Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 32 and SOYUZ-MS 28 have a collision risk of 84.44%! {"timestamp":"2026-04-05T14:57:20.778Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 32 and CREW DRAGON 12 have a collision risk of 83.34%! {"timestamp":"2026-04-05T14:57:20.779Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 32 and PROGRESS-MS 33 have a collision risk of 83.34%! {"timestamp":"2026-04-05T14:57:20.779Z"}
+[33mwarn[39m: HIGH RISK ALERT: SOYUZ-MS 28 and CREW DRAGON 12 have a collision risk of 83.89%! {"timestamp":"2026-04-05T14:57:20.780Z"}
+[33mwarn[39m: HIGH RISK ALERT: SOYUZ-MS 28 and PROGRESS-MS 33 have a collision risk of 83.89%! {"timestamp":"2026-04-05T14:57:20.781Z"}
+[33mwarn[39m: HIGH RISK ALERT: CREW DRAGON 12 and PROGRESS-MS 33 have a collision risk of 85.00%! {"timestamp":"2026-04-05T14:57:20.781Z"}
+[32minfo[39m: Automation: Collision check found 48 high-risk events. {"timestamp":"2026-04-05T14:57:20.891Z"}
+[32minfo[39m: Automation: Running lively update (10s interval)... {"timestamp":"2026-04-05T14:57:30.009Z"}
+Error updating satellites: Cannot read properties of null (reading 'position')
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and POISK have a collision risk of 85.00%! {"timestamp":"2026-04-05T14:57:30.740Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and ISS (NAUKA) have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:57:30.741Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and PROGRESS-MS 32 have a collision risk of 84.30%! {"timestamp":"2026-04-05T14:57:30.742Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and SOYUZ-MS 28 have a collision risk of 83.48%! {"timestamp":"2026-04-05T14:57:30.743Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and CREW DRAGON 12 have a collision risk of 82.53%! {"timestamp":"2026-04-05T14:57:30.743Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (ZARYA) and PROGRESS-MS 33 have a collision risk of 82.53%! {"timestamp":"2026-04-05T14:57:30.744Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and ISS (NAUKA) have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:57:30.745Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and PROGRESS-MS 32 have a collision risk of 84.30%! {"timestamp":"2026-04-05T14:57:30.745Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and SOYUZ-MS 28 have a collision risk of 83.48%! {"timestamp":"2026-04-05T14:57:30.746Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and CREW DRAGON 12 have a collision risk of 82.53%! {"timestamp":"2026-04-05T14:57:30.746Z"}
+[33mwarn[39m: HIGH RISK ALERT: POISK and PROGRESS-MS 33 have a collision risk of 82.53%! {"timestamp":"2026-04-05T14:57:30.747Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (TIANHE) and CSS (WENTIAN) have a collision risk of 84.72%! {"timestamp":"2026-04-05T14:57:30.747Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (TIANHE) and CSS (MENGTIAN) have a collision risk of 84.72%! {"timestamp":"2026-04-05T14:57:30.748Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (TIANHE) and TIANZHOU-9 have a collision risk of 84.58%! {"timestamp":"2026-04-05T14:57:30.748Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (TIANHE) and SHENZHOU-22 have a collision risk of 83.75%! {"timestamp":"2026-04-05T14:57:30.749Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (NAUKA) and PROGRESS-MS 32 have a collision risk of 84.44%! {"timestamp":"2026-04-05T14:57:30.750Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (NAUKA) and SOYUZ-MS 28 have a collision risk of 83.62%! {"timestamp":"2026-04-05T14:57:30.750Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (NAUKA) and CREW DRAGON 12 have a collision risk of 82.67%! {"timestamp":"2026-04-05T14:57:30.751Z"}
+[33mwarn[39m: HIGH RISK ALERT: ISS (NAUKA) and PROGRESS-MS 33 have a collision risk of 82.67%! {"timestamp":"2026-04-05T14:57:30.751Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (WENTIAN) and CSS (MENGTIAN) have a collision risk of 85.00%! {"timestamp":"2026-04-05T14:57:30.752Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (WENTIAN) and TIANZHOU-9 have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:57:30.752Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (WENTIAN) and SHENZHOU-22 have a collision risk of 84.02%! {"timestamp":"2026-04-05T14:57:30.753Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (MENGTIAN) and TIANZHOU-9 have a collision risk of 84.86%! {"timestamp":"2026-04-05T14:57:30.753Z"}
+[33mwarn[39m: HIGH RISK ALERT: CSS (MENGTIAN) and SHENZHOU-22 have a collision risk of 84.02%! {"timestamp":"2026-04-05T14:57:30.754Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 31 and DRAGON CRS-33 have a collision risk of 80.54%! {"timestamp":"2026-04-05T14:57:30.755Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 31 and CYGNUS NG-23 have a collision risk of 84.16%! {"timestamp":"2026-04-05T14:57:30.755Z"}
+[33mwarn[39m: HIGH RISK ALERT: TIANZHOU-9 and SHENZHOU-22 have a collision risk of 84.16%! {"timestamp":"2026-04-05T14:57:30.756Z"}
+[33mwarn[39m: HIGH RISK ALERT: DRAGON CRS-33 and CYGNUS NG-23 have a collision risk of 81.32%! {"timestamp":"2026-04-05T14:57:30.756Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 32 and SOYUZ-MS 28 have a collision risk of 84.16%! {"timestamp":"2026-04-05T14:57:30.757Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 32 and CREW DRAGON 12 have a collision risk of 83.21%! {"timestamp":"2026-04-05T14:57:30.757Z"}
+[33mwarn[39m: HIGH RISK ALERT: PROGRESS-MS 32 and PROGRESS-MS 33 have a collision risk of 83.21%! {"timestamp":"2026-04-05T14:57:30.758Z"}
+[33mwarn[39m: HIGH RISK ALERT: SOYUZ-MS 28 and CREW DRAGON 12 have a collision risk of 84.03%! {"timestamp":"2026-04-05T14:57:30.758Z"}
+[33mwarn[39m: HIGH RISK ALERT: SOYUZ-MS 28 and PROGRESS-MS 33 have a collision risk of 84.03%! {"timestamp":"2026-04-05T14:57:30.759Z"}
+[33mwarn[39m: HIGH RISK ALERT: CREW DRAGON 12 and PROGRESS-MS 33 have a collision risk of 85.00%! {"timestamp":"2026-04-05T14:57:30.759Z"}
+[32minfo[39m: Automation: Collision check found 48 high-risk events. {"timestamp":"2026-04-05T14:57:30.865Z"}
+[32minfo[39m: GET /api/analytics/summary {"timestamp":"2026-04-05T14:57:34.537Z"}
+[32minfo[39m: GET /api/analytics/distribution {"timestamp":"2026-04-05T14:57:34.539Z"}
+[32minfo[39m: GET /api/analytics/risk-trend {"timestamp":"2026-04-05T14:57:34.543Z"}
+[32minfo[39m: GET /api/analytics/history?limit=50 {"timestamp":"2026-04-05T14:57:34.546Z"}
