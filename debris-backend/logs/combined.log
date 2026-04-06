@@ -25690,3 +25690,189 @@
 {"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-06T19:42:33.019Z"}
 {"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-06T19:42:33.019Z"}
 {"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:42:40.008Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:42:50.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:43:00.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:43:10.008Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:43:20.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:43:30.011Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:43:40.009Z"}
+{"level":"info","message":"Automation: Running initial TLE sweep on startup...","timestamp":"2026-04-06T19:43:47.726Z"}
+{"level":"info","message":"TLE: Starting global TLE fetch from Celestrak...","timestamp":"2026-04-06T19:43:47.727Z"}
+{"level":"info","message":"TLE: Loaded 52 satellites from local seed file","timestamp":"2026-04-06T19:43:47.727Z"}
+{"level":"info","message":"Server running on port 5001","timestamp":"2026-04-06T19:43:47.764Z"}
+{"level":"info","message":"TLE: Fetched 31 objects for group stations (SATELLITE)","timestamp":"2026-04-06T19:43:49.648Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:43:50.009Z"}
+{"level":"info","message":"TLE: Starting global TLE fetch from Celestrak...","timestamp":"2026-04-06T19:43:50.010Z"}
+{"level":"info","message":"TLE: Loaded 52 satellites from local seed file","timestamp":"2026-04-06T19:43:50.011Z"}
+{"level":"info","message":"TLE: Fetched 148 objects for group visual (SATELLITE)","timestamp":"2026-04-06T19:43:52.052Z"}
+{"level":"info","message":"TLE: Fetched 70 objects for group weather (SATELLITE)","timestamp":"2026-04-06T19:43:54.491Z"}
+{"level":"warn","message":"TLE: Failed to fetch group active: Request failed with status code 403","timestamp":"2026-04-06T19:43:56.324Z"}
+{"level":"info","message":"TLE: Fetched 31 objects for group stations (SATELLITE)","timestamp":"2026-04-06T19:43:57.069Z"}
+{"level":"info","message":"TLE: Fetched 107 objects for group iridium-33-debris (DEBRIS)","timestamp":"2026-04-06T19:43:57.144Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:44:00.009Z"}
+{"level":"info","message":"TLE: Starting global TLE fetch from Celestrak...","timestamp":"2026-04-06T19:44:00.010Z"}
+{"level":"info","message":"TLE: Loaded 52 satellites from local seed file","timestamp":"2026-04-06T19:44:00.010Z"}
+{"level":"info","message":"TLE: Fetched 148 objects for group visual (SATELLITE)","timestamp":"2026-04-06T19:44:00.605Z"}
+{"level":"info","message":"TLE: Fetched 579 objects for group cosmos-2251-debris (DEBRIS)","timestamp":"2026-04-06T19:44:00.967Z"}
+{"level":"info","message":"TLE: Fetched 70 objects for group weather (SATELLITE)","timestamp":"2026-04-06T19:44:01.876Z"}
+{"level":"warn","message":"TLE: Failed to fetch group active: Request failed with status code 403","timestamp":"2026-04-06T19:44:03.728Z"}
+{"level":"info","message":"TLE: Fetched 31 objects for group stations (SATELLITE)","timestamp":"2026-04-06T19:44:04.157Z"}
+{"level":"info","message":"TLE: Fetched 1864 objects for group fengyun-1c-debris (DEBRIS)","timestamp":"2026-04-06T19:44:04.623Z"}
+{"level":"info","message":"TLE: Fetched 107 objects for group iridium-33-debris (DEBRIS)","timestamp":"2026-04-06T19:44:05.479Z"}
+{"level":"info","message":"TLE: Fetched 148 objects for group visual (SATELLITE)","timestamp":"2026-04-06T19:44:07.333Z"}
+{"level":"info","message":"TLE: Fetched 4 objects for group cosmos-1408-debris (DEBRIS)","timestamp":"2026-04-06T19:44:07.427Z"}
+{"level":"info","message":"TLE: Fetched 579 objects for group cosmos-2251-debris (DEBRIS)","timestamp":"2026-04-06T19:44:08.690Z"}
+{"level":"info","message":"TLE: Successfully consolidated 2851 unique objects (Local + Live)","timestamp":"2026-04-06T19:44:09.846Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:44:10.036Z"}
+{"level":"info","message":"TLE: Fetched 70 objects for group weather (SATELLITE)","timestamp":"2026-04-06T19:44:10.063Z"}
+{"level":"info","message":"Automation: Initial TLE sweep complete.","timestamp":"2026-04-06T19:44:10.436Z"}
+{"level":"info","message":"TLE: Fetched 1864 objects for group fengyun-1c-debris (DEBRIS)","timestamp":"2026-04-06T19:44:10.438Z"}
+{"level":"warn","message":"TLE: Failed to fetch group active: Request failed with status code 403","timestamp":"2026-04-06T19:44:10.582Z"}
+{"level":"info","message":"Automation: Initial collision sweep complete. Found 0 events.","timestamp":"2026-04-06T19:44:10.917Z"}
+{"level":"info","message":"TLE: Fetched 4 objects for group cosmos-1408-debris (DEBRIS)","timestamp":"2026-04-06T19:44:12.139Z"}
+{"level":"info","message":"TLE: Fetched 107 objects for group iridium-33-debris (DEBRIS)","timestamp":"2026-04-06T19:44:12.180Z"}
+{"level":"info","message":"TLE: Successfully consolidated 2851 unique objects (Local + Live)","timestamp":"2026-04-06T19:44:13.878Z"}
+{"level":"info","message":"Automation: Running initial TLE sweep on startup...","timestamp":"2026-04-06T19:44:14.364Z"}
+{"level":"info","message":"TLE: Starting global TLE fetch from Celestrak...","timestamp":"2026-04-06T19:44:14.366Z"}
+{"level":"info","message":"TLE: Loaded 52 satellites from local seed file","timestamp":"2026-04-06T19:44:14.367Z"}
+{"level":"info","message":"Server running on port 5001","timestamp":"2026-04-06T19:44:14.406Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:44:20.007Z"}
+{"level":"info","message":"TLE: Starting global TLE fetch from Celestrak...","timestamp":"2026-04-06T19:44:20.007Z"}
+{"level":"info","message":"TLE: Loaded 52 satellites from local seed file","timestamp":"2026-04-06T19:44:20.007Z"}
+{"level":"info","message":"TLE: Fetched 31 objects for group stations (SATELLITE)","timestamp":"2026-04-06T19:44:22.914Z"}
+{"level":"info","message":"TLE: Fetched 148 objects for group visual (SATELLITE)","timestamp":"2026-04-06T19:44:24.718Z"}
+{"level":"info","message":"TLE: Fetched 31 objects for group stations (SATELLITE)","timestamp":"2026-04-06T19:44:25.985Z"}
+{"level":"info","message":"TLE: Fetched 70 objects for group weather (SATELLITE)","timestamp":"2026-04-06T19:44:26.449Z"}
+{"level":"warn","message":"TLE: Failed to fetch group active: Request failed with status code 403","timestamp":"2026-04-06T19:44:27.969Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:44:30.006Z"}
+{"level":"info","message":"TLE: Starting global TLE fetch from Celestrak...","timestamp":"2026-04-06T19:44:30.007Z"}
+{"level":"info","message":"TLE: Loaded 52 satellites from local seed file","timestamp":"2026-04-06T19:44:30.007Z"}
+{"level":"info","message":"TLE: Fetched 148 objects for group visual (SATELLITE)","timestamp":"2026-04-06T19:44:30.642Z"}
+{"level":"info","message":"TLE: Fetched 70 objects for group weather (SATELLITE)","timestamp":"2026-04-06T19:44:32.379Z"}
+{"level":"warn","message":"TLE: Failed to fetch group active: Request failed with status code 403","timestamp":"2026-04-06T19:44:33.510Z"}
+{"level":"info","message":"TLE: Fetched 107 objects for group iridium-33-debris (DEBRIS)","timestamp":"2026-04-06T19:44:35.023Z"}
+{"level":"info","message":"TLE: Fetched 31 objects for group stations (SATELLITE)","timestamp":"2026-04-06T19:44:35.103Z"}
+{"level":"info","message":"TLE: Fetched 107 objects for group iridium-33-debris (DEBRIS)","timestamp":"2026-04-06T19:44:35.120Z"}
+{"level":"info","message":"TLE: Fetched 148 objects for group visual (SATELLITE)","timestamp":"2026-04-06T19:44:35.949Z"}
+{"level":"info","message":"TLE: Fetched 579 objects for group cosmos-2251-debris (DEBRIS)","timestamp":"2026-04-06T19:44:36.038Z"}
+{"level":"info","message":"TLE: Fetched 70 objects for group weather (SATELLITE)","timestamp":"2026-04-06T19:44:36.412Z"}
+{"level":"warn","message":"TLE: Failed to fetch group active: Request failed with status code 403","timestamp":"2026-04-06T19:44:36.878Z"}
+{"level":"info","message":"TLE: Fetched 1864 objects for group fengyun-1c-debris (DEBRIS)","timestamp":"2026-04-06T19:44:37.273Z"}
+{"level":"info","message":"TLE: Fetched 107 objects for group iridium-33-debris (DEBRIS)","timestamp":"2026-04-06T19:44:37.324Z"}
+{"level":"info","message":"TLE: Fetched 4 objects for group cosmos-1408-debris (DEBRIS)","timestamp":"2026-04-06T19:44:37.693Z"}
+{"level":"info","message":"TLE: Fetched 579 objects for group cosmos-2251-debris (DEBRIS)","timestamp":"2026-04-06T19:44:38.095Z"}
+{"level":"info","message":"TLE: Fetched 579 objects for group cosmos-2251-debris (DEBRIS)","timestamp":"2026-04-06T19:44:38.157Z"}
+{"level":"info","message":"TLE: Successfully consolidated 2851 unique objects (Local + Live)","timestamp":"2026-04-06T19:44:39.181Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:44:40.004Z"}
+{"level":"info","message":"TLE: Fetched 1864 objects for group fengyun-1c-debris (DEBRIS)","timestamp":"2026-04-06T19:44:40.792Z"}
+{"level":"info","message":"TLE: Fetched 4 objects for group cosmos-1408-debris (DEBRIS)","timestamp":"2026-04-06T19:44:42.706Z"}
+{"level":"info","message":"TLE: Successfully consolidated 2851 unique objects (Local + Live)","timestamp":"2026-04-06T19:44:44.474Z"}
+{"level":"info","message":"TLE: Fetched 1864 objects for group fengyun-1c-debris (DEBRIS)","timestamp":"2026-04-06T19:44:45.992Z"}
+{"level":"info","message":"TLE: Fetched 4 objects for group cosmos-1408-debris (DEBRIS)","timestamp":"2026-04-06T19:44:46.484Z"}
+{"level":"info","message":"TLE: Successfully consolidated 2851 unique objects (Local + Live)","timestamp":"2026-04-06T19:44:46.887Z"}
+{"level":"info","message":"Automation: Initial TLE sweep complete.","timestamp":"2026-04-06T19:44:47.314Z"}
+{"level":"info","message":"Automation: Initial collision sweep complete. Found 0 events.","timestamp":"2026-04-06T19:44:47.586Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:44:50.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:45:00.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:45:10.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:45:20.008Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:45:30.008Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:45:40.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:45:50.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:46:00.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:46:10.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:46:20.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:46:30.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:46:40.013Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:46:50.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:47:00.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:47:10.012Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:47:20.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:47:30.011Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:47:40.008Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:47:50.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:48:00.008Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:48:10.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:48:20.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:48:30.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:48:40.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:48:50.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:49:00.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:49:10.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:49:20.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:49:30.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:49:40.012Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:49:50.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:50:00.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:50:10.011Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:50:20.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:50:30.011Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:50:40.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:50:50.011Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:51:00.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:51:10.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:51:20.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:51:30.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:51:40.007Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:51:50.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:52:00.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:52:10.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:52:20.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:52:30.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:52:40.008Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:52:50.011Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:53:00.011Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:53:10.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:53:20.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:53:30.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:53:40.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:53:50.011Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:54:00.011Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:54:10.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:54:20.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:54:30.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:54:40.008Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:54:50.011Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:55:00.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:55:10.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:55:20.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:55:30.013Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:55:40.008Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:55:50.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:56:00.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:56:10.011Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:56:20.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:56:30.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:56:40.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:56:50.011Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:57:00.011Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:57:10.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:57:20.008Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:57:30.012Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:57:40.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:57:50.013Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:58:00.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:58:10.011Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:58:20.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:58:30.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:58:40.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:58:50.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:59:00.011Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:59:10.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:59:20.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:59:30.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:59:40.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T19:59:50.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T20:00:00.011Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T20:00:10.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T20:00:20.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T20:00:30.011Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T20:00:40.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T20:00:50.011Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T20:01:00.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T20:01:10.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T20:01:20.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T20:01:30.014Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T20:01:40.012Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T20:01:50.014Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-06T20:02:00.008Z"}
