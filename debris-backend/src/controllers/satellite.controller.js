@@ -1,6 +1,6 @@
 const Satellite = require("../models/Satellite");
 const fetchTLEData = require("../services/tle.service");
-const propagateOrbit = require("../services/orbit.service");
+const { propagateAll } = require("../services/orbit.service");
 const NodeCache = require("node-cache");
 
 const cache = new NodeCache({ stdTTL: 120 });
@@ -13,36 +13,48 @@ exports.updateSatellites = async (req, res) => {
       return res.status(500).json({ error: "Failed to fetch valid TLE data" });
     }
 
-    const updatedSatellites = [];
+    // Phase 1: Parallel Bulk Propagation using Worker Threads
+    console.time("BulkPropagation");
+    const propagatedStates = await propagateAll(tleData);
+    console.timeEnd("BulkPropagation");
 
-    for (const sat of tleData) {
-      const position = propagateOrbit(sat.line1, sat.line2);
-      if (!position) continue;
-
-      const updatedSat = await Satellite.findOneAndUpdate(
-        { name: sat.name },
-        {
-          name: sat.name,
-          tleLine1: sat.line1,
-          tleLine2: sat.line2,
-          position: {
-            latitude: position.latitude,
-            longitude: position.longitude,
-            altitude: position.altitude
-          },
-          eci: position.eci,
-          velocity: position.velocity,
-          type: sat.type
-        },
-        { upsert: true, returnDocument: 'after' }
-      );
-
-      if (updatedSat) {
-        updatedSatellites.push(updatedSat);
-      }
+    if (propagatedStates.length === 0) {
+      return res.status(500).json({ error: "No satellites could be propagated" });
     }
 
-    // Broadcast updates via WebSocket with the correct message type
+    // Phase 2: High-Performance Database Bulk Write
+    const bulkOps = propagatedStates.map(sat => ({
+      updateOne: {
+        filter: { name: sat.name },
+        update: {
+          $set: {
+            name: sat.name,
+            tleLine1: sat.line1 || "", // Worker needs to return these if we want to update them
+            tleLine2: sat.line2 || "",
+            position: {
+              latitude: sat.latitude,
+              longitude: sat.longitude,
+              altitude: sat.altitude
+            },
+            eci: sat.eci,
+            velocity: sat.velocity,
+            type: sat.type,
+            updatedAt: new Date()
+          }
+        },
+        upsert: true
+      }
+    }));
+
+    await Satellite.bulkWrite(bulkOps);
+
+    // Fetch the updated satellites for the frontend (or just send the states)
+    // For large datasets, we might want to only send a subset or use a more efficient stream.
+    const updatedSatellites = await Satellite.find({
+      name: { $in: propagatedStates.map(s => s.name) }
+    }).lean();
+
+    // Broadcast updates via WebSocket
     if (req.app) {
       const wss = req.app.get("wss");
       if (wss) {
@@ -57,12 +69,17 @@ exports.updateSatellites = async (req, res) => {
 
     cache.flushAll();
 
-    res.json({ message: "Satellites Updated", count: updatedSatellites.length });
+    res.json({ 
+        message: "Satellites Updated Properly (Parallelized)", 
+        count: updatedSatellites.length,
+        propagationTime: "See server logs"
+    });
   } catch (error) {
     console.error("Error updating satellites:", error.message);
     res.status(500).json({ error: "Failed to update satellites", details: error.message });
   }
 };
+
 
 exports.getSatellites = async (req, res) => {
   try {

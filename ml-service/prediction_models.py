@@ -1,6 +1,7 @@
 import numpy as np
 import pandas as pd
 from sklearn.linear_model import LinearRegression
+from sklearn.ensemble import IsolationForest
 import os
 
 def get_debris_growth_forecast():
@@ -46,16 +47,21 @@ def get_debris_growth_forecast():
         return [{"year": 2026 + i, "count": 35000 + (3000 * i)} for i in range(11)]
 
 
-def get_risk_matrix_data():
+def get_risk_matrix_data(solar_flux=150):
     """
-    Generates an 8x8 grid of risk probabilities for distances vs velocities.
+    Generates an 8x8 grid of risk probabilities, scaled by solar flux.
+    Higher solar flux increases atmospheric drag/density in LEO.
     """
     distances = np.linspace(0.1, 10, 8)
     velocities = np.linspace(1, 15, 8)
+    # Scaling factor: Solar flux usually ranges from 70 (low) to 250 (high)
+    flux_multiplier = 1.0 + (max(0, solar_flux - 70) / 400)
+    
     matrix = []
     for d in distances:
         for v in velocities:
-            risk = np.exp(-d / 2) * (1 - np.exp(-v / 5))
+            # d is inverse risk, v is direct risk, flux increases collision probability in LEO
+            risk = np.exp(-d / 2) * (1 - np.exp(-v / 5)) * flux_multiplier
             matrix.append({
                 "distance": float(round(d, 2)),
                 "velocity": float(round(v, 2)),
@@ -178,3 +184,31 @@ def get_kessler_index():
             "ten_year_projection": round(float(cascade_prob * 100), 2)
         })
     return results
+
+def get_orbital_anomalies(satellite_data):
+    """
+    Uses Isolation Forest to detect satellites with unusual orbital parameters.
+    Input: List of satellites with {name, altitude, velocity_x, velocity_y, velocity_z}
+    """
+    if not satellite_data or len(satellite_data) < 10:
+        return []
+
+    df = pd.DataFrame(satellite_data)
+    features = ['altitude', 'velocity_x', 'velocity_y', 'velocity_z']
+    X = df[features].values
+
+    # Train isolation forest (contamination=5% assumes 5% are anomalies)
+    model = IsolationForest(n_estimators=100, contamination=0.05, random_state=42)
+    preds = model.fit_predict(X)
+
+    anomalies = []
+    for i, p in enumerate(preds):
+        if p == -1: # Anomaly detected
+            sat = satellite_data[i]
+            anomalies.append({
+                "name": sat["name"],
+                "reason": "Sudden maneuver or unplanned fragmentation detected",
+                "confidence": float(abs(model.decision_function(X[i:i+1])[0]))
+            })
+    
+    return anomalies

@@ -6,7 +6,8 @@
   "scripts": {
     "start": "node src/server.js",
     "dev": "nodemon src/server.js",
-    "dev:full": "bash start_pipeline.sh"
+    "dev:ml": "cd ../ml-service && uvicorn main:app --port 8001 --reload",
+    "dev:all": "concurrently -n \"BACKEND,ML\" -c \"green,blue\" \"npm run dev\" \"npm run dev:ml\""
   },
   "keywords": [],
   "author": "",
@@ -18,12 +19,17 @@
     "dotenv": "^17.3.1",
     "express": "^5.2.1",
     "express-rate-limit": "^8.2.1",
+    "mongodb": "^7.1.1",
     "mongoose": "^9.2.3",
     "node-cache": "^5.1.2",
     "node-cron": "^4.2.1",
     "nodemon": "^3.1.14",
+    "rbush-3d": "^0.0.4",
     "satellite.js": "^6.0.2",
     "winston": "^3.19.0",
     "ws": "^8.19.0"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
   }
 }

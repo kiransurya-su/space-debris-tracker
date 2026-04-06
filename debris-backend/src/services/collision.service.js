@@ -1,3 +1,4 @@
+const { RBush3D: RBush } = require("rbush-3d");
 const { calculateDistance, calculateRelativeVelocity } = require("./math.utils");
 const { getRiskScore } = require("./ml.service");
 const Conjunction = require("../models/Conjunction");
@@ -5,79 +6,69 @@ const logger = require("../utils/logger");
 
 const ALTITUDE_THRESHOLD = 50;
 const DISTANCE_THRESHOLD = 20;
-// Grid cell size in kilometers. Needs to be at least DISTANCE_THRESHOLD to ensure we don't miss any.
-const CELL_SIZE = 50;
-
-// Helper to calculate the 3D grid key for a given ECI position
-const getGridKey = (eci) => {
-  const cx = Math.floor(eci.x / CELL_SIZE);
-  const cy = Math.floor(eci.y / CELL_SIZE);
-  const cz = Math.floor(eci.z / CELL_SIZE);
-  return `${cx},${cy},${cz}`;
-};
-
-// Helper to get keys for the cell and its 26 immediate 3D neighbors
-function getNeighborKeys(eci) {
-  const cx = Math.floor(eci.x / CELL_SIZE);
-  const cy = Math.floor(eci.y / CELL_SIZE);
-  const cz = Math.floor(eci.z / CELL_SIZE);
-  const keys = [];
-
-  for (let dx = -1; dx <= 1; dx++) {
-    for (let dy = -1; dy <= 1; dy++) {
-      for (let dz = -1; dz <= 1; dz++) {
-        keys.push(`${cx + dx},${cy + dy},${cz + dz}`);
-      }
-    }
-  }
-  return keys;
-}
 
 const checkCollisions = async (satellites) => {
   const results = [];
-  const grid = new Map();
+  
+  // Initialize 3D R-Tree
+  const tree = new RBush();
+  
+  // Phase 1: Bulk Load R-Tree with satellite data
+  const items = satellites
+    .filter(sat => sat.eci && sat.position)
+    .map(sat => ({
+      minX: sat.eci.x,
+      minY: sat.eci.y,
+      minZ: sat.eci.z,
+      maxX: sat.eci.x,
+      maxY: sat.eci.y,
+      maxZ: sat.eci.z,
+      sat: sat
+    }));
 
-  // Phase 1: Spatial Hashing - Bucket satellites into the 3D grid based on ECI
-  for (const sat of satellites) {
-    if (!sat.eci || !sat.position) continue;
-    const key = getGridKey(sat.eci);
-    if (!grid.has(key)) {
-      grid.set(key, []);
-    }
-    grid.get(key).push(sat);
-  }
+  if (items.length === 0) return [];
+  tree.load(items);
 
   // Set to keep track of evaluated pairs to avoid checking A->B and B->A
   const evaluatedPairs = new Set();
 
-  // Phase 2: Check collisions only within neighboring cells
-  for (const satA of satellites) {
-    if (!satA.eci || !satA.position) continue;
+  // Phase 2: Query R-Tree for potential neighbors
+  for (const itemA of items) {
+    const satA = itemA.sat;
 
-    // Check this satellite against objects in its local 3x3x3 cell neighborhood
-    const neighborKeys = getNeighborKeys(satA.eci);
+    // Search for satellites within the bounding box of our distance threshold
+    const neighbors = tree.search({
+      minX: satA.eci.x - DISTANCE_THRESHOLD,
+      minY: satA.eci.y - DISTANCE_THRESHOLD,
+      minZ: satA.eci.z - DISTANCE_THRESHOLD,
+      maxX: satA.eci.x + DISTANCE_THRESHOLD,
+      maxY: satA.eci.y + DISTANCE_THRESHOLD,
+      maxZ: satA.eci.z + DISTANCE_THRESHOLD
+    });
 
-    for (const key of neighborKeys) {
-      const neighbors = grid.get(key) || [];
+    for (const itemB of neighbors) {
+      const satB = itemB.sat;
 
-      for (const satB of neighbors) {
-        // Skip self
-        if (satA._id.toString() === satB._id.toString()) continue;
+      // Skip self
+      if (satA._id.toString() === satB._id.toString()) continue;
 
-        // Ensure we only evaluate each unique pair once
-        const pairId = [satA._id.toString(), satB._id.toString()].sort().join('-');
-        if (evaluatedPairs.has(pairId)) continue;
-        evaluatedPairs.add(pairId);
+      // Ensure we only evaluate each unique pair once
+      const pairId = [satA._id.toString(), satB._id.toString()].sort().join("-");
+      if (evaluatedPairs.has(pairId)) continue;
+      evaluatedPairs.add(pairId);
 
-        // Standard collision checks
-        const altitudeDiff = Math.abs(satA.position.altitude - satB.position.altitude);
-        if (altitudeDiff > ALTITUDE_THRESHOLD) continue;
+      // 1. Altitude Check (Faster than full distance calculation)
+      const altitudeDiff = Math.abs(satA.position.altitude - satB.position.altitude);
+      if (altitudeDiff > ALTITUDE_THRESHOLD) continue;
 
-        const distance = calculateDistance(satA.eci, satB.eci);
-        if (distance > DISTANCE_THRESHOLD) continue;
+      // 2. Exact Euclidean Distance Check
+      const distance = calculateDistance(satA.eci, satB.eci);
+      if (distance > DISTANCE_THRESHOLD) continue;
 
-        const relativeVelocity = calculateRelativeVelocity(satA.velocity, satB.velocity);
+      // 3. Risk Intelligence Assessment
+      const relativeVelocity = calculateRelativeVelocity(satA.velocity, satB.velocity);
 
+      try {
         const riskScore = await getRiskScore({
           distance,
           relativeVelocity,
@@ -95,11 +86,13 @@ const checkCollisions = async (satellites) => {
 
           results.push(record);
 
-          // Basic Alerting Mechanism
+          // High-priority alerting
           if (riskScore > 0.8) {
-            logger.warn(`HIGH RISK ALERT: ${satA.name} and ${satB.name} have a collision risk of ${(riskScore * 100).toFixed(2)}%!`);
+            logger.warn(`[RTREE] HIGH RISK ALERT: ${satA.name} <-> ${satB.name} | Risk: ${(riskScore * 100).toFixed(1)}% | Dist: ${distance.toFixed(2)}km`);
           }
         }
+      } catch (err) {
+        logger.error(`Collision Risk Assessment Failed for ${satA.name}/${satB.name}: ${err.message}`);
       }
     }
   }

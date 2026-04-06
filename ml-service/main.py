@@ -1,6 +1,7 @@
-from fastapi import FastAPI
+from fastapi import FastAPI, Body
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
+from typing import List, Optional
 import numpy as np
 import pandas as pd
 import joblib
@@ -13,10 +14,11 @@ from prediction_models import (
     get_orbital_decay_prediction,
     get_conjunction_frequency,
     get_debris_source_classification,
-    get_kessler_index
+    get_kessler_index,
+    get_orbital_anomalies
 )
 
-app = FastAPI(title="Space Debris ML Service", version="3.0")
+app = FastAPI(title="Space Debris ML Service", version="4.0")
 
 app.add_middleware(
     CORSMiddleware,
@@ -38,9 +40,16 @@ class ConjunctionFeatures(BaseModel):
     relativeVelocity: float
     altitudeDifference: float
 
+class SatelliteData(BaseModel):
+    name: str
+    altitude: float
+    velocity_x: float
+    velocity_y: float
+    velocity_z: float
+
 @app.get("/")
 def health_check():
-    return {"status": "ok", "service": "ML Service v3.0", "endpoints": 6}
+    return {"status": "ok", "service": "ML Service v4.0", "endpoints": 7}
 
 @app.post("/predict-risk")
 def predict_risk(features: ConjunctionFeatures):
@@ -55,13 +64,19 @@ def predict_risk(features: ConjunctionFeatures):
     predicted_risk = model.predict(input_data)[0]
     return {"risk_score": float(np.clip(predicted_risk, 0.0, 1.0))}
 
+@app.post("/analyze-anomalies")
+def analyze_anomalies(data: List[SatelliteData]):
+    # Convert Pydantic objects to dictionaries for the model function
+    dict_data = [item.dict() for item in data]
+    return {"anomalies": get_orbital_anomalies(dict_data)}
+
 @app.get("/predict-growth")
 def predict_growth():
     return {"prediction": get_debris_growth_forecast()}
 
 @app.get("/risk-matrix")
-def risk_matrix():
-    return {"matrix": get_risk_matrix_data()}
+def risk_matrix(solar_flux: Optional[float] = 150):
+    return {"matrix": get_risk_matrix_data(solar_flux)}
 
 @app.get("/orbital-decay")
 def orbital_decay():

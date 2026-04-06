@@ -21,6 +21,7 @@
     "react-router-dom": "^7.14.0",
     "react-use-websocket": "^4.13.0",
     "recharts": "^3.7.0",
+    "satellite.js": "^7.0.0",
     "tailwindcss": "^4.2.1",
     "three": "^0.183.2",
     "vite-plugin-cesium": "^1.2.23"

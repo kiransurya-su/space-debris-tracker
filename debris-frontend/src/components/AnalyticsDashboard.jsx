@@ -6,7 +6,7 @@ import {
 import { AlertTriangle, Satellite, ShieldAlert, Activity } from 'lucide-react';
 import axios from 'axios';
 
-const API_BASE = 'http://localhost:5001';
+const API_BASE = import.meta.env.VITE_API_BASE || '';
 
 const COLORS = ['#22c55e', '#eab308', '#ef4444', '#3b82f6'];
 const ZONE_COLORS = { LEO: '#22c55e', MEO: '#eab308', GEO: '#ef4444', HEO: '#3b82f6' };

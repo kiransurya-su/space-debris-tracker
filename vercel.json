@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "debris-frontend/package.json",
+      "use": "@vercel/static-build",
+      "config": { "distDir": "dist" }
+    },
+    {
+      "src": "debris-backend/src/app.js",
+      "use": "@vercel/node"
+    },
+    {
+      "src": "ml-service/main.py",
+      "use": "@vercel/python"
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "debris-backend/src/app.js"
+    },
+    {
+      "source": "/ml/(.*)",
+      "destination": "ml-service/main.py"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "debris-frontend/$1"
+    }
+  ],
+  "crons": [
+    {
+      "path": "/api/automation/run",
+      "schedule": "0 * * * *"
+    }
+  ]
+}

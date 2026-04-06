@@ -1,18 +1,34 @@
 const express = require("express");
 const router = express.Router();
-const controller = require("../controllers/analytics.controller");
+const analyticsController = require("../controllers/analytics.controller");
 
-router.get("/summary", controller.getSummary);
-router.get("/history", controller.getHistory);
-router.get("/distribution", controller.getDistribution);
-router.get("/risk-trend", controller.getRiskTrend);
+/**
+ * ORIGINAL DASHBOARD ENDPOINTS
+ */
+router.get("/summary", analyticsController.getSummary);
+router.get("/distribution", analyticsController.getDistribution);
+router.get("/risk-trend", analyticsController.getRiskTrend);
+router.get("/history", analyticsController.getHistory);
 
-// ML Prediction Endpoints
-router.get("/prediction/growth", controller.getPredictionGrowth);
-router.get("/prediction/risk-matrix", controller.getRiskMatrix);
-router.get("/prediction/orbital-decay", controller.getOrbitalDecay);
-router.get("/prediction/conjunction-frequency", controller.getConjunctionFrequency);
-router.get("/prediction/debris-sources", controller.getDebrisSources);
-router.get("/prediction/kessler-index", controller.getKesslerIndex);
+/**
+ * NEW AI ENHANCED ENDPOINTS (PHASE 2 & 3)
+ */
+router.get("/anomalies", analyticsController.getAnomalies);
+router.get("/space-weather", analyticsController.getSpaceWeather);
+router.get("/kessler-index", analyticsController.getKesslerIndex);
+
+/**
+ * PREDICTION ENGINE SUB-ROUTES (DSI PAGE)
+ * Path: /api/analytics/prediction/*
+ */
+const predictRouter = express.Router();
+predictRouter.get("/growth", analyticsController.getGrowth);
+predictRouter.get("/risk-matrix", analyticsController.getRiskMatrix);
+predictRouter.get("/orbital-decay", analyticsController.getOrbitalDecay);
+predictRouter.get("/conjunction-frequency", analyticsController.getConjFreq);
+predictRouter.get("/debris-sources", analyticsController.getSources);
+predictRouter.get("/kessler-index", analyticsController.getKesslerIndex);
+
+router.use("/prediction", predictRouter);
 
 module.exports = router;

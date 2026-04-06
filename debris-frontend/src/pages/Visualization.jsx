@@ -1,20 +1,28 @@
 import React, { useState } from 'react';
 import GlobeViewer from '../components/GlobeViewer';
 import SpaceBackground from '../components/SpaceBackground';
-import { Target, ShieldAlert, Cpu, Crosshair } from 'lucide-react';
+import { Target, ShieldAlert, Cpu, Crosshair, Clock, Layers } from 'lucide-react';
 
 export default function Visualization() {
-  const [filters] = useState({
+  const [filters, setFilters] = useState({
     searchQuery: '',
-    minAltitude: 0,
-    maxAltitude: 36000,
-    minRisk: 0.7, // High threat monitoring by default
-    showOrbitTrails: true,
-    showHeatmap: true
+    showSatellites: true,
+    showDebris: true,
+    timeOffset: 0, // Minutes into the future
+    showRiskOnly: false
   });
 
+  const handleTimeChange = (e) => {
+    setFilters(prev => ({ ...prev, timeOffset: parseInt(e.target.value) }));
+  };
+
+  const toggleFilter = (key) => {
+    setFilters(prev => ({ ...prev, [key]: !prev[key] }));
+  };
+
+
   return (
-    <div className="relative w-full h-full min-h-screen overflow-hidden bg-black text-green-500 font-mono pt-16">
+    <div className="relative w-full h-full min-h-screen overflow-hid~zden bg-black text-green-500 font-mono pt-16">
       
       {/* 1. BASE LAYER - DEEP SPACE */}
       <div className="fixed inset-0 z-0 pointer-events-none opacity-30">
@@ -62,8 +70,61 @@ export default function Visualization() {
            </div>
         </div>
 
+        {/* BOTTOM HUD - CONTROL CONSOLE */}
+        <div className="absolute bottom-10 left-1/2 -translate-x-1/2 flex items-center gap-6 pointer-events-auto bg-black/90 border border-green-500/30 p-4 backdrop-blur-xl rounded-none shadow-[0_0_20px_rgba(34,197,94,0.1)]">
+           <div className="flex flex-col gap-1 w-64">
+              <div className="flex justify-between items-center text-[10px] font-black uppercase tracking-[0.2em]">
+                 <span className="flex items-center gap-2"><Clock className="w-3 h-3"/> Orbital_Time_Machine</span>
+                 <span className="text-green-400">+{filters.timeOffset}m</span>
+              </div>
+              <input 
+                 type="range" 
+                 min="0" 
+                 max="1440" // 24 hours
+                 step="10"
+                 value={filters.timeOffset}
+                 onChange={handleTimeChange}
+                 className="w-full h-1 bg-green-900 rounded-none appearance-none cursor-pointer accent-green-500"
+              />
+           </div>
+
+           <div className="h-10 w-[1px] bg-green-500/20 mx-2"></div>
+
+           <div className="flex items-center gap-4">
+              <div className="flex flex-col gap-1">
+                 <span className="text-[8px] font-black uppercase text-green-800 tracking-widest mb-1 flex items-center gap-1">
+                    <Layers className="w-2 h-2"/> Filter_Arrays
+                 </span>
+                 <div className="flex gap-2">
+                    <button 
+                       onClick={() => toggleFilter('showSatellites')}
+                       className={`px-3 py-1 text-[9px] font-bold border ${filters.showSatellites ? 'bg-green-500 text-black border-transparent' : 'bg-transparent text-green-700 border-green-900'}`}
+                    >
+                       SATELLITES
+                    </button>
+                    <button 
+                       onClick={() => toggleFilter('showDebris')}
+                       className={`px-3 py-1 text-[9px] font-bold border ${filters.showDebris ? 'bg-red-500 text-black border-transparent' : 'bg-transparent text-red-900 border-red-950'}`}
+                    >
+                       DEBRIS
+                    </button>
+                 </div>
+              </div>
+           </div>
+
+           <div className="h-10 w-[1px] bg-green-500/20 mx-2"></div>
+
+           <div className="flex flex-col gap-1 text-right">
+              <span className="text-[10px] font-bold text-green-400">MISSION_TIME</span>
+              <span className="text-xl font-black tabular-nums tracking-tighter">
+                {new Date(Date.now() + filters.timeOffset * 60000).toLocaleTimeString([], { hour12: false })}
+              </span>
+           </div>
+        </div>
+
         {/* Bottom Right Telemetry */}
         <div className="flex justify-end mt-auto pointer-events-auto">
+
            <div className="bg-black/80 border-r-4 border-green-500 p-6 backdrop-blur-md w-80 text-right">
               <div className="flex items-center justify-end gap-3 mb-6">
                  <span className="text-[10px] font-bold text-green-700 uppercase tracking-[0.4em]">Hardware_Link</span>

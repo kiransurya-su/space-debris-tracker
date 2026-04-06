@@ -12,7 +12,7 @@ import {
 } from 'lucide-react';
 import SpaceBackground from '../components/SpaceBackground';
 
-const API = 'http://localhost:5001/api/analytics/prediction';
+const API = import.meta.env.VITE_API_URL || '/api/analytics/prediction';
 
 const HudCard = ({ children, title, icon: Icon, iconColor = 'text-green-400', tag }) => (
   <div className="bg-black/80 border border-green-500/30 p-5 flex flex-col gap-4 relative group hover:border-green-500/50 transition-colors">
@@ -38,22 +38,37 @@ const ChartTooltip = ({ color = '#22c55e' }) => ({
 export default function PredictiveAnalytics() {
   const [data, setData] = useState({
     growth: [], riskMatrix: [], decay: [],
-    conjFreq: [], sources: { by_type: [], by_nation: [] }, kessler: []
+    conjFreq: [], sources: { by_type: [], by_nation: [] }, kessler: [],
+    anomalies: [], spaceWeather: null
   });
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
     const fetchAll = async () => {
       try {
-        const endpoints = ['growth', 'risk-matrix', 'orbital-decay', 'conjunction-frequency', 'debris-sources', 'kessler-index'];
-        const responses = await Promise.all(endpoints.map(e => axios.get(`${API}/${e}`).catch(() => ({ data: { data: [] } }))));
+        const ANALYTICS_API = import.meta.env.VITE_API_URL ? `${import.meta.env.VITE_API_URL}/analytics` : '/api/analytics';
+        const PREDICT_API = `${ANALYTICS_API}/prediction`;
+
+        const [growth, risk, decay, freq, sources, kessler, anomalies, weather] = await Promise.all([
+          axios.get(`${PREDICT_API}/growth`).catch(() => ({ data: { data: [] } })),
+          axios.get(`${PREDICT_API}/risk-matrix`).catch(() => ({ data: { data: [] } })),
+          axios.get(`${PREDICT_API}/orbital-decay`).catch(() => ({ data: { data: [] } })),
+          axios.get(`${PREDICT_API}/conjunction-frequency`).catch(() => ({ data: { data: [] } })),
+          axios.get(`${PREDICT_API}/debris-sources`).catch(() => ({ data: { data: [] } })),
+          axios.get(`${PREDICT_API}/kessler-index`).catch(() => ({ data: { data: [] } })),
+          axios.get(`${ANALYTICS_API}/anomalies`).catch(() => ({ data: { anomalies: [] } })),
+          axios.get(`${ANALYTICS_API}/space-weather`).catch(() => ({ data: { solarFlux: null } }))
+        ]);
+
         setData({
-          growth: responses[0].data.data || [],
-          riskMatrix: responses[1].data.data || [],
-          decay: responses[2].data.data || [],
-          conjFreq: responses[3].data.data || [],
-          sources: responses[4].data.data || { by_type: [], by_nation: [] },
-          kessler: responses[5].data.data || []
+          growth: growth.data.data || [],
+          riskMatrix: risk.data.data || [],
+          decay: decay.data.data || [],
+          conjFreq: freq.data.data || [],
+          sources: sources.data.data || { by_type: [], by_nation: [] },
+          kessler: kessler.data.data || [],
+          anomalies: anomalies.data.anomalies || [],
+          spaceWeather: weather.data
         });
       } catch (err) {
         console.error("Fetch error:", err);
@@ -62,6 +77,7 @@ export default function PredictiveAnalytics() {
     };
     fetchAll();
   }, []);
+
 
   if (loading) {
     return (
@@ -219,68 +235,61 @@ export default function PredictiveAnalytics() {
           </HudCard>
         </div>
 
-        {/* Row 3: Debris Sources + Kessler Index */}
+        {/* Additional Layer: Anomalies + Space Weather */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-          <HudCard title="Debris_Source_Classification" icon={Globe2} iconColor="text-purple-400" tag="ORIGIN_ANALYSIS">
-            <div className="grid grid-cols-2 gap-4">
-              <div className="h-[240px]">
-                <p className="text-[8px] text-green-800 font-bold uppercase tracking-widest mb-2 text-center">By Type</p>
-                <ResponsiveContainer width="100%" height="90%">
-                  <PieChart>
-                    <Pie data={data.sources.by_type} dataKey="count" nameKey="type" cx="50%" cy="50%" outerRadius={75} innerRadius={35} strokeWidth={1} stroke="#000" animationDuration={1500}>
-                      {(data.sources.by_type || []).map((_, i) => (
-                        <Cell key={i} fill={PIE_COLORS[i % PIE_COLORS.length]} fillOpacity={0.8} />
-                      ))}
-                    </Pie>
-                    <Tooltip {...ChartTooltip({ color: '#a855f7' })} />
-                  </PieChart>
-                </ResponsiveContainer>
-              </div>
-              <div className="h-[240px]">
-                <p className="text-[8px] text-green-800 font-bold uppercase tracking-widest mb-2 text-center">By Nation</p>
-                <ResponsiveContainer width="100%" height="90%">
-                  <BarChart data={data.sources.by_nation} layout="vertical">
-                    <XAxis type="number" stroke="#22c55e30" fontSize={8} tickLine={false} />
-                    <YAxis type="category" dataKey="nation" stroke="#22c55e40" fontSize={8} tickLine={false} width={60} />
-                    <Tooltip {...ChartTooltip({ color: '#8b5cf6' })} />
-                    <Bar dataKey="count" fill="#8b5cf6" fillOpacity={0.6} animationDuration={1500}>
-                      {(data.sources.by_nation || []).map((_, i) => (
-                        <Cell key={i} fill={PIE_COLORS[i % PIE_COLORS.length]} fillOpacity={0.7} />
-                      ))}
-                    </Bar>
-                  </BarChart>
-                </ResponsiveContainer>
-              </div>
+          <HudCard title="Orbital_Anomaly_Detections" icon={Zap} iconColor="text-yellow-400" tag="ISOLATION_FOREST_ACTIVE">
+            <div className="max-h-[200px] overflow-y-auto pr-2 custom-scrollbar flex flex-col gap-2">
+              {data.anomalies.length > 0 ? data.anomalies.map((ano, i) => (
+                <div key={i} className="bg-yellow-500/5 border border-yellow-500/20 p-3 flex justify-between items-center group hover:bg-yellow-500/10 transition-colors">
+                  <div>
+                    <p className="text-[10px] font-black text-yellow-500 tracking-widest">{ano.name}</p>
+                    <p className="text-[8px] text-yellow-800 font-bold uppercase">{ano.reason}</p>
+                  </div>
+                  <div className="text-right">
+                    <p className="text-[10px] font-black text-white">{Math.round(ano.confidence * 100)}%</p>
+                    <p className="text-[8px] text-yellow-900 font-bold uppercase">CONFIDENCE</p>
+                  </div>
+                </div>
+              )) : (
+                <div className="h-20 flex items-center justify-center border border-green-500/10">
+                   <p className="text-[9px] text-green-900 uppercase font-bold tracking-widest">No anomalies detected in last sweep</p>
+                </div>
+              )}
             </div>
+            <p className="text-[8px] text-yellow-900 font-bold uppercase tracking-widest leading-relaxed mt-2 italic">
+               * Anomalies indicate unplanned maneuvers or high-velocity fragmentations.
+            </p>
           </HudCard>
 
-          <HudCard title="Kessler_Syndrome_Index" icon={AlertTriangle} iconColor="text-red-400" tag="CASCADE_PROBABILITY">
-            <div className="h-[240px] w-full">
-              <ResponsiveContainer width="100%" height="100%">
-                <BarChart data={data.kessler} layout="vertical">
-                  <CartesianGrid strokeDasharray="3 3" stroke="#22c55e08" horizontal={false} />
-                  <XAxis type="number" domain={[0, 1]} stroke="#22c55e40" fontSize={9} tickLine={false} tickFormatter={(v) => `${(v * 100).toFixed(0)}%`} />
-                  <YAxis type="category" dataKey="altitude_band" stroke="#22c55e40" fontSize={9} tickLine={false} width={80} />
-                  <Tooltip {...ChartTooltip({ color: '#ef4444' })} formatter={(v) => `${(v * 100).toFixed(2)}%`} />
-                  <Bar dataKey="cascade_probability" animationDuration={1500}>
-                    {data.kessler.map((entry, i) => (
-                      <Cell key={i} fill={KESSLER_COLORS[entry.risk_level] || '#22c55e'} fillOpacity={0.7} />
-                    ))}
-                  </Bar>
-                </BarChart>
-              </ResponsiveContainer>
-            </div>
-            <div className="grid grid-cols-2 md:grid-cols-5 gap-2">
-              {data.kessler.map((k, i) => (
-                <div key={i} className="bg-black/60 border p-2 text-center" style={{ borderColor: (KESSLER_COLORS[k.risk_level] || '#22c55e') + '40' }}>
-                  <p className="text-[8px] font-bold uppercase tracking-wider text-green-700">{k.altitude_band}</p>
-                  <p className="text-base font-black mt-1" style={{ color: KESSLER_COLORS[k.risk_level] }}>{k.ten_year_projection}%</p>
-                  <p className="text-[7px] font-bold uppercase tracking-widest mt-0.5" style={{ color: KESSLER_COLORS[k.risk_level] }}>{k.risk_level}</p>
+          <HudCard title="Space_Weather_Telemetry" icon={Globe2} iconColor="text-blue-500" tag={`STATUS: ${data.spaceWeather?.solarFlux?.status || 'OFFLINE'}`}>
+             <div className="flex flex-col gap-4">
+                <div className="grid grid-cols-2 gap-4">
+                   <div className="bg-blue-500/5 border border-blue-500/20 p-4 text-center">
+                      <p className="text-[9px] font-black text-blue-800 uppercase mb-1">Solar_Flux (F10.7)</p>
+                      <p className="text-3xl font-black text-blue-400 italic tabular-nums">
+                         {data.spaceWeather?.solarFlux?.f107 || '---'}
+                      </p>
+                      <p className="text-[8px] font-bold text-blue-950 mt-1">SFU UNITS</p>
+                   </div>
+                   <div className="bg-blue-500/5 border border-blue-500/20 p-4 text-center">
+                      <p className="text-[9px] font-black text-blue-800 uppercase mb-1">Atmospheric_Drag</p>
+                      <p className="text-3xl font-black text-blue-400 italic tracking-tighter">
+                         {data.spaceWeather?.solarFlux?.f107 > 150 ? 'ELEVATED' : 'STABLE'}
+                      </p>
+                      <p className="text-[8px] font-bold text-blue-950 mt-1">LEO IMPACT LEVEL</p>
+                   </div>
                 </div>
-              ))}
-            </div>
+                <div className="bg-blue-500/10 border-l-2 border-blue-500 p-3">
+                   <p className="text-[9px] font-bold text-blue-300 uppercase tracking-widest">
+                      {data.spaceWeather?.recommendation || "System calibrating space weather sensors..."}
+                   </p>
+                </div>
+             </div>
           </HudCard>
         </div>
+
+        {/* Row 3: Debris Sources + Kessler Index */}
+
 
         {/* Summary Stats Row */}
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
