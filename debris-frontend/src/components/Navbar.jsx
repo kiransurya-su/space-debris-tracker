@@ -1,8 +1,29 @@
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 import { NavLink } from 'react-router-dom';
 import { Home, Activity, Globe, Brain, Zap, Cpu } from 'lucide-react';
 
 export default function Navbar() {
+  const [currentTime, setCurrentTime] = useState(new Date());
+
+  useEffect(() => {
+    const timer = setInterval(() => {
+      setCurrentTime(new Date());
+    }, 1000);
+    return () => clearInterval(timer);
+  }, []);
+
+  const formatGST = (date) => {
+    // Add 4 hours for Gulf Standard Time (GST, UTC+4)
+    const gstDate = new Date(date.getTime() + (4 * 60 * 60 * 1000));
+    const year = gstDate.getUTCFullYear();
+    const month = String(gstDate.getUTCMonth() + 1).padStart(2, '0');
+    const day = String(gstDate.getUTCDate()).padStart(2, '0');
+    const hours = String(gstDate.getUTCHours()).padStart(2, '0');
+    const minutes = String(gstDate.getUTCMinutes()).padStart(2, '0');
+    const seconds = String(gstDate.getUTCSeconds()).padStart(2, '0');
+    return `${year}-${month}-${day} // ${hours}:${minutes}:${seconds}`;
+  };
+
   return (
     <nav className="fixed top-0 left-0 w-full z-50 pointer-events-none">
       <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between pointer-events-auto mt-2">
@@ -92,7 +113,7 @@ export default function Navbar() {
           <div className="flex flex-col items-end">
             <span className="text-[9px] font-bold text-green-600/60 uppercase tracking-widest leading-none">Global Standard Time</span>
             <span className="text-xs font-bold text-green-400 font-mono tracking-widest">
-              2026-04-05 // 14:21:42
+              {formatGST(currentTime)}
             </span>
           </div>
           <Zap className="w-4 h-4 text-green-500 animate-pulse ml-2" />

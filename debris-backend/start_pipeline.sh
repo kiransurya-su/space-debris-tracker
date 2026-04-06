@@ -15,9 +15,13 @@ echo "🧠 Retraining the Random Forest AI model..."
 python3 train_model.py
 
 # 4. Start the Python FastAPI Server in the background
-echo "🟢 Starting Python ML Service (Port 8000)..."
-uvicorn main:app --port 8000 &
+echo "🟢 Starting Python ML Service (Port 8001)..."
+# Using 8001 to match ML_SERVICE_URL in debris-backend/.env
+uvicorn main:app --port 8001 &
 ML_PID=$!
+
+# Wait a few seconds for the ML service to warm up
+sleep 3
 
 # 5. Start the Node.js Backend Server
 echo "🟢 Starting Node.js Director (Port 5001)..."
@@ -29,4 +33,5 @@ NODE_PID=$!
 trap "echo 'Shutting down servers...'; kill $ML_PID; kill $NODE_PID; exit" SIGINT SIGTERM
 
 # Keep the script running so the servers stay alive
+echo "✅ Both servers are running. Press CTRL+C to stop."
 wait
