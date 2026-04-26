@@ -15,7 +15,6 @@ router.get("/history", analyticsController.getHistory);
  */
 router.get("/anomalies", analyticsController.getAnomalies);
 router.get("/space-weather", analyticsController.getSpaceWeather);
-router.get("/kessler-index", analyticsController.getKesslerIndex);
 
 /**
  * PREDICTION ENGINE SUB-ROUTES (DSI PAGE)

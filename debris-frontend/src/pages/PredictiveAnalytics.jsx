@@ -12,7 +12,6 @@ import {
 } from 'lucide-react';
 import SpaceBackground from '../components/SpaceBackground';
 
-const API = import.meta.env.VITE_API_URL || '/api/analytics/prediction';
 
 const HudCard = ({ children, title, icon: Icon, iconColor = 'text-green-400', tag }) => (
   <div className="bg-black/80 border border-green-500/30 p-5 flex flex-col gap-4 relative group hover:border-green-500/50 transition-colors">

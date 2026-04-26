@@ -22,7 +22,7 @@ export default function Visualization() {
 
 
   return (
-    <div className="relative w-full h-full min-h-screen overflow-hid~zden bg-black text-green-500 font-mono pt-16">
+    <div className="relative w-full h-full min-h-screen overflow-hidden bg-black text-green-500 font-mono pt-16">
       
       {/* 1. BASE LAYER - DEEP SPACE */}
       <div className="fixed inset-0 z-0 pointer-events-none opacity-30">
