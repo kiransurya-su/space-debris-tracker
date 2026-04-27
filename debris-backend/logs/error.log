@@ -355,3 +355,4 @@
 {"level":"error","message":"Anomaly analysis failed: Request failed with status code 404","timestamp":"2026-04-06T19:20:28.612Z"}
 {"level":"error","message":"Anomaly analysis failed: Request failed with status code 404","timestamp":"2026-04-06T19:21:14.283Z"}
 {"level":"error","message":"Anomaly analysis failed: Request failed with status code 404","timestamp":"2026-04-06T19:21:14.295Z"}
+{"level":"error","message":"Automation 10s loop error: Connection to 127.0.0.1:27017 interrupted due to server monitor timeout","timestamp":"2026-04-27T06:58:25.145Z"}

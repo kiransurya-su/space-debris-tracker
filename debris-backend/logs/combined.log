@@ -29791,3 +29791,914 @@
 {"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-26T17:35:40.009Z"}
 {"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-26T17:35:50.009Z"}
 {"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-26T17:36:00.009Z"}
+{"level":"info","message":"Automation: Running initial TLE sweep on startup...","timestamp":"2026-04-27T02:04:37.988Z"}
+{"level":"info","message":"TLE: Starting global TLE fetch from Celestrak...","timestamp":"2026-04-27T02:04:37.989Z"}
+{"level":"info","message":"TLE: Loaded 52 satellites from local seed file","timestamp":"2026-04-27T02:04:37.990Z"}
+{"level":"info","message":"Server running on port 5001","timestamp":"2026-04-27T02:04:38.022Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T02:04:40.008Z"}
+{"level":"info","message":"TLE: Starting global TLE fetch from Celestrak...","timestamp":"2026-04-27T02:04:40.009Z"}
+{"level":"info","message":"TLE: Loaded 52 satellites from local seed file","timestamp":"2026-04-27T02:04:40.010Z"}
+{"level":"info","message":"TLE: Fetched 28 objects for group stations (SATELLITE)","timestamp":"2026-04-27T02:04:40.168Z"}
+{"level":"info","message":"TLE: Fetched 148 objects for group visual (SATELLITE)","timestamp":"2026-04-27T02:04:40.936Z"}
+{"level":"info","message":"TLE: Fetched 70 objects for group weather (SATELLITE)","timestamp":"2026-04-27T02:04:41.383Z"}
+{"level":"info","message":"TLE: Fetched 28 objects for group stations (SATELLITE)","timestamp":"2026-04-27T02:04:41.816Z"}
+{"level":"info","message":"TLE: Fetched 148 objects for group visual (SATELLITE)","timestamp":"2026-04-27T02:04:42.737Z"}
+{"level":"info","message":"TLE: Fetched 70 objects for group weather (SATELLITE)","timestamp":"2026-04-27T02:04:43.154Z"}
+{"level":"info","message":"TLE: Fetched 15214 objects for group active (SATELLITE)","timestamp":"2026-04-27T02:04:47.443Z"}
+{"level":"info","message":"TLE: Fetched 15214 objects for group active (SATELLITE)","timestamp":"2026-04-27T02:04:47.546Z"}
+{"level":"info","message":"TLE: Fetched 108 objects for group iridium-33-debris (DEBRIS)","timestamp":"2026-04-27T02:04:48.136Z"}
+{"level":"info","message":"TLE: Fetched 108 objects for group iridium-33-debris (DEBRIS)","timestamp":"2026-04-27T02:04:48.139Z"}
+{"level":"info","message":"TLE: Fetched 585 objects for group cosmos-2251-debris (DEBRIS)","timestamp":"2026-04-27T02:04:48.632Z"}
+{"level":"info","message":"TLE: Fetched 585 objects for group cosmos-2251-debris (DEBRIS)","timestamp":"2026-04-27T02:04:48.649Z"}
+{"level":"info","message":"TLE: Fetched 1867 objects for group fengyun-1c-debris (DEBRIS)","timestamp":"2026-04-27T02:04:49.405Z"}
+{"level":"info","message":"TLE: Fetched 1867 objects for group fengyun-1c-debris (DEBRIS)","timestamp":"2026-04-27T02:04:49.452Z"}
+{"level":"info","message":"TLE: Fetched 4 objects for group cosmos-1408-debris (DEBRIS)","timestamp":"2026-04-27T02:04:49.833Z"}
+{"level":"info","message":"TLE: Fetched 4 objects for group cosmos-1408-debris (DEBRIS)","timestamp":"2026-04-27T02:04:49.869Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T02:04:50.009Z"}
+{"level":"info","message":"TLE: Starting global TLE fetch from Celestrak...","timestamp":"2026-04-27T02:04:50.010Z"}
+{"level":"info","message":"TLE: Loaded 52 satellites from local seed file","timestamp":"2026-04-27T02:04:50.010Z"}
+{"level":"info","message":"TLE: Successfully consolidated 17961 unique objects (Local + Live)","timestamp":"2026-04-27T02:04:50.210Z"}
+{"level":"info","message":"TLE: Successfully consolidated 17961 unique objects (Local + Live)","timestamp":"2026-04-27T02:04:50.280Z"}
+{"level":"info","message":"GET /api/satellites?limit=1000","timestamp":"2026-04-27T02:04:51.525Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T02:04:51.530Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T02:04:51.533Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T02:04:51.535Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T02:04:51.536Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T02:04:51.585Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T02:04:51.596Z"}
+{"level":"info","message":"GET /api/satellites?limit=1000","timestamp":"2026-04-27T02:04:51.605Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T02:04:51.632Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T02:04:51.633Z"}
+{"level":"info","message":"TLE: Fetched 28 objects for group stations (SATELLITE)","timestamp":"2026-04-27T02:04:52.501Z"}
+{"level":"info","message":"TLE: Fetched 148 objects for group visual (SATELLITE)","timestamp":"2026-04-27T02:04:53.290Z"}
+{"level":"info","message":"TLE: Fetched 70 objects for group weather (SATELLITE)","timestamp":"2026-04-27T02:04:53.811Z"}
+{"level":"warn","message":"TLE: Failed to fetch group active: Request failed with status code 403","timestamp":"2026-04-27T02:04:54.273Z"}
+{"level":"info","message":"TLE: Fetched 108 objects for group iridium-33-debris (DEBRIS)","timestamp":"2026-04-27T02:04:54.720Z"}
+{"level":"info","message":"TLE: Fetched 585 objects for group cosmos-2251-debris (DEBRIS)","timestamp":"2026-04-27T02:04:55.640Z"}
+{"level":"info","message":"TLE: Fetched 1867 objects for group fengyun-1c-debris (DEBRIS)","timestamp":"2026-04-27T02:04:56.799Z"}
+{"level":"info","message":"TLE: Fetched 4 objects for group cosmos-1408-debris (DEBRIS)","timestamp":"2026-04-27T02:04:57.479Z"}
+{"level":"info","message":"TLE: Successfully consolidated 2858 unique objects (Local + Live)","timestamp":"2026-04-27T02:04:57.848Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T02:05:00.006Z"}
+{"level":"info","message":"GET /api/satellites?limit=1000","timestamp":"2026-04-27T02:05:01.035Z"}
+{"level":"info","message":"GET /api/satellites?limit=1000","timestamp":"2026-04-27T02:05:01.075Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T02:05:10.004Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T02:05:20.007Z"}
+{"level":"info","message":"GET /api/analytics/prediction/conjunction-frequency","timestamp":"2026-04-27T02:05:23.417Z"}
+{"level":"info","message":"GET /api/analytics/prediction/growth","timestamp":"2026-04-27T02:05:23.419Z"}
+{"level":"info","message":"GET /api/analytics/prediction/orbital-decay","timestamp":"2026-04-27T02:05:23.420Z"}
+{"level":"info","message":"GET /api/analytics/prediction/debris-sources","timestamp":"2026-04-27T02:05:23.424Z"}
+{"level":"info","message":"GET /api/analytics/prediction/kessler-index","timestamp":"2026-04-27T02:05:23.426Z"}
+{"level":"info","message":"GET /api/analytics/space-weather","timestamp":"2026-04-27T02:05:23.427Z"}
+{"level":"info","message":"GET /api/analytics/prediction/risk-matrix","timestamp":"2026-04-27T02:05:23.431Z"}
+{"level":"info","message":"GET /api/analytics/anomalies","timestamp":"2026-04-27T02:05:23.433Z"}
+{"level":"info","message":"GET /api/analytics/prediction/conjunction-frequency","timestamp":"2026-04-27T02:05:23.434Z"}
+{"level":"info","message":"GET /api/analytics/prediction/debris-sources","timestamp":"2026-04-27T02:05:23.435Z"}
+{"level":"info","message":"GET /api/analytics/prediction/orbital-decay","timestamp":"2026-04-27T02:05:23.442Z"}
+{"level":"info","message":"GET /api/analytics/prediction/kessler-index","timestamp":"2026-04-27T02:05:23.443Z"}
+{"level":"info","message":"GET /api/analytics/prediction/risk-matrix","timestamp":"2026-04-27T02:05:23.445Z"}
+{"level":"info","message":"GET /api/analytics/prediction/growth","timestamp":"2026-04-27T02:05:23.462Z"}
+{"level":"info","message":"GET /api/analytics/anomalies","timestamp":"2026-04-27T02:05:23.586Z"}
+{"level":"info","message":"GET /api/analytics/space-weather","timestamp":"2026-04-27T02:05:25.035Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T02:05:30.007Z"}
+{"level":"info","message":"Automation: Initial TLE sweep complete.","timestamp":"2026-04-27T02:05:37.775Z"}
+{"level":"info","message":"Automation: Initial collision sweep complete. Found 0 events.","timestamp":"2026-04-27T02:05:38.022Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T02:05:40.008Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T02:05:50.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T02:06:00.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T02:06:10.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T02:06:20.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T02:06:30.007Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T02:06:40.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T02:06:50.010Z"}
+{"level":"info","message":"Automation: Running initial TLE sweep on startup...","timestamp":"2026-04-27T05:24:06.411Z"}
+{"level":"info","message":"TLE: Starting global TLE fetch from Celestrak...","timestamp":"2026-04-27T05:24:06.412Z"}
+{"level":"info","message":"TLE: Loaded 52 satellites from local seed file","timestamp":"2026-04-27T05:24:06.412Z"}
+{"level":"info","message":"Server running on port 5001","timestamp":"2026-04-27T05:24:06.443Z"}
+{"level":"info","message":"TLE: Fetched 28 objects for group stations (SATELLITE)","timestamp":"2026-04-27T05:24:08.463Z"}
+{"level":"info","message":"TLE: Fetched 148 objects for group visual (SATELLITE)","timestamp":"2026-04-27T05:24:09.586Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:24:10.009Z"}
+{"level":"info","message":"TLE: Starting global TLE fetch from Celestrak...","timestamp":"2026-04-27T05:24:10.009Z"}
+{"level":"info","message":"TLE: Loaded 52 satellites from local seed file","timestamp":"2026-04-27T05:24:10.010Z"}
+{"level":"info","message":"TLE: Fetched 70 objects for group weather (SATELLITE)","timestamp":"2026-04-27T05:24:10.207Z"}
+{"level":"info","message":"TLE: Fetched 28 objects for group stations (SATELLITE)","timestamp":"2026-04-27T05:24:11.443Z"}
+{"level":"info","message":"TLE: Fetched 148 objects for group visual (SATELLITE)","timestamp":"2026-04-27T05:24:12.146Z"}
+{"level":"info","message":"TLE: Fetched 70 objects for group weather (SATELLITE)","timestamp":"2026-04-27T05:24:12.664Z"}
+{"level":"info","message":"TLE: Fetched 15213 objects for group active (SATELLITE)","timestamp":"2026-04-27T05:24:14.639Z"}
+{"level":"info","message":"TLE: Fetched 108 objects for group iridium-33-debris (DEBRIS)","timestamp":"2026-04-27T05:24:15.017Z"}
+{"level":"info","message":"TLE: Fetched 585 objects for group cosmos-2251-debris (DEBRIS)","timestamp":"2026-04-27T05:24:15.532Z"}
+{"level":"info","message":"TLE: Fetched 1867 objects for group fengyun-1c-debris (DEBRIS)","timestamp":"2026-04-27T05:24:16.273Z"}
+{"level":"info","message":"TLE: Fetched 4 objects for group cosmos-1408-debris (DEBRIS)","timestamp":"2026-04-27T05:24:16.651Z"}
+{"level":"info","message":"TLE: Successfully consolidated 17960 unique objects (Local + Live)","timestamp":"2026-04-27T05:24:16.900Z"}
+{"level":"info","message":"GET /api/satellites?limit=1000","timestamp":"2026-04-27T05:24:19.173Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T05:24:19.177Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T05:24:19.180Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T05:24:19.182Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T05:24:19.184Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T05:24:19.200Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T05:24:19.205Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T05:24:19.208Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T05:24:19.218Z"}
+{"level":"info","message":"GET /api/satellites?limit=1000","timestamp":"2026-04-27T05:24:19.264Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:24:20.008Z"}
+{"level":"info","message":"GET /api/satellites?limit=1000","timestamp":"2026-04-27T05:24:24.946Z"}
+{"level":"info","message":"GET /api/satellites?limit=1000","timestamp":"2026-04-27T05:24:24.974Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:24:30.008Z"}
+{"level":"info","message":"GET /api/analytics/prediction/orbital-decay","timestamp":"2026-04-27T05:24:32.548Z"}
+{"level":"info","message":"GET /api/analytics/prediction/debris-sources","timestamp":"2026-04-27T05:24:32.551Z"}
+{"level":"info","message":"GET /api/analytics/prediction/growth","timestamp":"2026-04-27T05:24:32.553Z"}
+{"level":"info","message":"GET /api/analytics/prediction/risk-matrix","timestamp":"2026-04-27T05:24:32.555Z"}
+{"level":"info","message":"GET /api/analytics/prediction/conjunction-frequency","timestamp":"2026-04-27T05:24:32.557Z"}
+{"level":"info","message":"GET /api/analytics/anomalies","timestamp":"2026-04-27T05:24:32.559Z"}
+{"level":"info","message":"GET /api/analytics/prediction/kessler-index","timestamp":"2026-04-27T05:24:32.574Z"}
+{"level":"info","message":"GET /api/analytics/space-weather","timestamp":"2026-04-27T05:24:32.575Z"}
+{"level":"info","message":"GET /api/analytics/prediction/orbital-decay","timestamp":"2026-04-27T05:24:32.577Z"}
+{"level":"info","message":"GET /api/analytics/prediction/debris-sources","timestamp":"2026-04-27T05:24:32.578Z"}
+{"level":"info","message":"GET /api/analytics/prediction/risk-matrix","timestamp":"2026-04-27T05:24:32.590Z"}
+{"level":"info","message":"GET /api/analytics/prediction/conjunction-frequency","timestamp":"2026-04-27T05:24:32.593Z"}
+{"level":"info","message":"GET /api/analytics/prediction/kessler-index","timestamp":"2026-04-27T05:24:32.594Z"}
+{"level":"info","message":"GET /api/analytics/prediction/growth","timestamp":"2026-04-27T05:24:32.620Z"}
+{"level":"info","message":"GET /api/analytics/anomalies","timestamp":"2026-04-27T05:24:32.727Z"}
+{"level":"info","message":"GET /api/satellites?limit=1000","timestamp":"2026-04-27T05:24:33.808Z"}
+{"level":"info","message":"GET /api/satellites?limit=1000","timestamp":"2026-04-27T05:24:33.829Z"}
+{"level":"info","message":"GET /api/satellites?limit=1000","timestamp":"2026-04-27T05:24:34.579Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T05:24:34.600Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T05:24:34.602Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T05:24:34.603Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T05:24:34.604Z"}
+{"level":"info","message":"GET /api/satellites?limit=1000","timestamp":"2026-04-27T05:24:34.605Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T05:24:34.626Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T05:24:34.628Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T05:24:34.630Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T05:24:34.641Z"}
+{"level":"info","message":"GET /api/analytics/space-weather","timestamp":"2026-04-27T05:24:34.721Z"}
+{"level":"info","message":"TLE: Fetched 15213 objects for group active (SATELLITE)","timestamp":"2026-04-27T05:24:35.823Z"}
+{"level":"info","message":"TLE: Fetched 108 objects for group iridium-33-debris (DEBRIS)","timestamp":"2026-04-27T05:24:36.142Z"}
+{"level":"info","message":"TLE: Fetched 585 objects for group cosmos-2251-debris (DEBRIS)","timestamp":"2026-04-27T05:24:37.033Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:24:40.007Z"}
+{"level":"info","message":"TLE: Fetched 1867 objects for group fengyun-1c-debris (DEBRIS)","timestamp":"2026-04-27T05:24:41.365Z"}
+{"level":"info","message":"TLE: Fetched 4 objects for group cosmos-1408-debris (DEBRIS)","timestamp":"2026-04-27T05:24:41.740Z"}
+{"level":"info","message":"TLE: Successfully consolidated 17960 unique objects (Local + Live)","timestamp":"2026-04-27T05:24:42.063Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T05:24:44.600Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T05:24:44.603Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T05:24:44.606Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T05:24:44.609Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:24:50.008Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T05:24:54.601Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T05:24:54.604Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T05:24:54.607Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T05:24:54.610Z"}
+{"level":"info","message":"GET /api/satellites?limit=1000","timestamp":"2026-04-27T05:24:56.609Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T05:24:56.647Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T05:24:56.648Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T05:24:56.650Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T05:24:56.652Z"}
+{"level":"info","message":"GET /api/satellites?limit=1000","timestamp":"2026-04-27T05:24:56.654Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T05:24:56.685Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T05:24:56.686Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T05:24:56.702Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T05:24:56.704Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:25:00.012Z"}
+{"level":"info","message":"Automation: Initial TLE sweep complete.","timestamp":"2026-04-27T05:27:19.526Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:27:20.016Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T05:27:22.938Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T05:27:22.939Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T05:27:22.948Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T05:27:22.951Z"}
+{"level":"info","message":"Automation: Initial collision sweep complete. Found 0 events.","timestamp":"2026-04-27T05:27:23.412Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:27:30.007Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T05:27:33.867Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T05:27:33.869Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T05:27:33.870Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T05:27:33.871Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:27:40.005Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T05:27:43.865Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T05:27:43.866Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T05:27:43.867Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T05:27:43.868Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:27:50.005Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T05:27:53.867Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T05:27:53.868Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T05:27:53.868Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T05:27:53.870Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:28:00.005Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T05:28:03.865Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T05:28:03.866Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T05:28:03.867Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T05:28:03.868Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:28:10.006Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T05:28:13.866Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T05:28:13.867Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T05:28:13.868Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T05:28:13.869Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:28:20.007Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T05:28:23.865Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T05:28:23.866Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T05:28:23.867Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T05:28:23.868Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:28:30.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:28:40.007Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:28:50.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:29:00.010Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T05:29:09.865Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T05:29:09.866Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T05:29:09.866Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T05:29:09.867Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:29:10.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:29:20.007Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T05:29:25.045Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T05:29:25.048Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T05:29:25.050Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T05:29:25.051Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:29:30.008Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:29:40.096Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:29:50.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:30:00.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:30:10.007Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:30:20.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:30:30.007Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:30:40.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:30:50.007Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:31:00.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:31:10.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:31:20.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:31:30.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:31:40.007Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:31:50.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:32:00.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:32:10.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:32:20.004Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:32:30.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:32:40.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:32:50.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:33:00.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:33:10.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:33:20.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:33:30.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:33:40.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:33:50.004Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:34:00.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:34:10.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:35:10.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:35:20.007Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:35:30.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:35:40.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:35:50.007Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:36:00.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:36:10.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:36:20.007Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:36:30.004Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:36:40.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:36:50.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:37:00.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:37:10.007Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:37:20.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:37:30.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:37:40.011Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:37:50.008Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:38:00.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:38:10.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:38:20.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:38:30.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:38:40.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:38:50.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:39:00.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:39:10.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:39:20.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:39:30.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:39:40.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:39:50.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:40:00.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:40:10.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:40:20.006Z"}
+{"level":"info","message":"GET /api/analytics/prediction/growth","timestamp":"2026-04-27T05:40:24.291Z"}
+{"level":"info","message":"GET /api/analytics/prediction/risk-matrix","timestamp":"2026-04-27T05:40:24.294Z"}
+{"level":"info","message":"GET /api/analytics/prediction/orbital-decay","timestamp":"2026-04-27T05:40:24.296Z"}
+{"level":"info","message":"GET /api/analytics/prediction/conjunction-frequency","timestamp":"2026-04-27T05:40:24.298Z"}
+{"level":"info","message":"GET /api/analytics/prediction/debris-sources","timestamp":"2026-04-27T05:40:24.299Z"}
+{"level":"info","message":"GET /api/analytics/prediction/kessler-index","timestamp":"2026-04-27T05:40:24.302Z"}
+{"level":"info","message":"GET /api/analytics/anomalies","timestamp":"2026-04-27T05:40:24.328Z"}
+{"level":"info","message":"GET /api/analytics/space-weather","timestamp":"2026-04-27T05:40:24.330Z"}
+{"level":"info","message":"GET /api/analytics/prediction/risk-matrix","timestamp":"2026-04-27T05:40:24.336Z"}
+{"level":"info","message":"GET /api/analytics/prediction/orbital-decay","timestamp":"2026-04-27T05:40:24.336Z"}
+{"level":"info","message":"GET /api/analytics/prediction/debris-sources","timestamp":"2026-04-27T05:40:24.336Z"}
+{"level":"info","message":"GET /api/analytics/prediction/conjunction-frequency","timestamp":"2026-04-27T05:40:24.347Z"}
+{"level":"info","message":"GET /api/analytics/prediction/kessler-index","timestamp":"2026-04-27T05:40:24.348Z"}
+{"level":"info","message":"GET /api/analytics/prediction/growth","timestamp":"2026-04-27T05:40:24.363Z"}
+{"level":"info","message":"GET /api/analytics/anomalies","timestamp":"2026-04-27T05:40:24.513Z"}
+{"level":"info","message":"GET /api/analytics/space-weather","timestamp":"2026-04-27T05:40:25.665Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:40:30.008Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:40:40.007Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:40:50.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:41:00.007Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:41:10.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:41:20.007Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:41:30.007Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:41:40.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:41:50.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:42:00.008Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:42:10.004Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:42:20.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:42:30.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:42:40.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:42:50.013Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:43:00.016Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:43:10.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:43:20.008Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:43:30.003Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:43:40.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:43:50.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:44:00.004Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:44:10.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:44:20.007Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:44:30.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:44:40.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:44:50.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:45:00.013Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:45:10.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:45:20.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:45:30.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:45:40.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:45:50.007Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:46:00.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:46:10.004Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:46:20.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:46:30.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:46:40.004Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:46:50.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:47:00.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:47:10.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:47:20.004Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:47:30.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:47:40.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:47:50.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:48:00.027Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:48:10.016Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:48:20.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:48:30.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:48:40.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:48:50.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:49:00.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:49:10.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:49:20.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:49:30.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:49:40.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:49:50.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:50:00.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:50:10.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:50:20.004Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:50:30.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:50:40.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:50:50.007Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:51:00.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:51:10.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:51:20.004Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:51:30.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:51:40.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:51:50.007Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:52:00.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:52:10.004Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:52:20.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:52:30.004Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:52:40.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:52:50.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:53:00.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:53:10.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:53:20.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:53:30.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:53:40.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:53:50.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:54:00.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:54:10.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:54:20.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:54:30.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:54:40.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:54:50.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:55:00.007Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:55:10.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:55:20.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:55:30.005Z"}
+{"level":"info","message":"GET /api/analytics/prediction/growth","timestamp":"2026-04-27T05:55:38.695Z"}
+{"level":"info","message":"GET /api/analytics/prediction/risk-matrix","timestamp":"2026-04-27T05:55:38.698Z"}
+{"level":"info","message":"GET /api/analytics/prediction/conjunction-frequency","timestamp":"2026-04-27T05:55:38.700Z"}
+{"level":"info","message":"GET /api/analytics/prediction/orbital-decay","timestamp":"2026-04-27T05:55:38.701Z"}
+{"level":"info","message":"GET /api/analytics/prediction/debris-sources","timestamp":"2026-04-27T05:55:38.703Z"}
+{"level":"info","message":"GET /api/analytics/prediction/kessler-index","timestamp":"2026-04-27T05:55:38.704Z"}
+{"level":"info","message":"GET /api/analytics/anomalies","timestamp":"2026-04-27T05:55:38.720Z"}
+{"level":"info","message":"GET /api/analytics/space-weather","timestamp":"2026-04-27T05:55:38.723Z"}
+{"level":"info","message":"GET /api/analytics/prediction/risk-matrix","timestamp":"2026-04-27T05:55:38.728Z"}
+{"level":"info","message":"GET /api/analytics/prediction/conjunction-frequency","timestamp":"2026-04-27T05:55:38.729Z"}
+{"level":"info","message":"GET /api/analytics/prediction/orbital-decay","timestamp":"2026-04-27T05:55:38.729Z"}
+{"level":"info","message":"GET /api/analytics/prediction/debris-sources","timestamp":"2026-04-27T05:55:38.744Z"}
+{"level":"info","message":"GET /api/analytics/prediction/kessler-index","timestamp":"2026-04-27T05:55:38.745Z"}
+{"level":"info","message":"GET /api/analytics/prediction/growth","timestamp":"2026-04-27T05:55:38.756Z"}
+{"level":"info","message":"GET /api/analytics/space-weather","timestamp":"2026-04-27T05:55:39.848Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T05:55:40.007Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:07:00.023Z"}
+{"level":"info","message":"GET /api/analytics/anomalies","timestamp":"2026-04-27T06:07:08.025Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:07:10.012Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:07:20.012Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:07:30.008Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:07:40.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:07:50.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:08:00.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:08:10.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:08:20.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:08:30.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:08:40.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:08:50.006Z"}
+{"level":"info","message":"GET /api/satellites?limit=1000","timestamp":"2026-04-27T06:08:56.863Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T06:08:56.865Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T06:08:56.866Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T06:08:56.868Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:09:00.006Z"}
+{"level":"info","message":"Automation: Running initial TLE sweep on startup...","timestamp":"2026-04-27T06:09:09.190Z"}
+{"level":"info","message":"TLE: Starting global TLE fetch from Celestrak...","timestamp":"2026-04-27T06:09:09.191Z"}
+{"level":"info","message":"TLE: Loaded 52 satellites from local seed file","timestamp":"2026-04-27T06:09:09.191Z"}
+{"level":"info","message":"Server running on port 5001","timestamp":"2026-04-27T06:09:09.223Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:09:10.004Z"}
+{"level":"info","message":"TLE: Starting global TLE fetch from Celestrak...","timestamp":"2026-04-27T06:09:10.004Z"}
+{"level":"info","message":"TLE: Loaded 52 satellites from local seed file","timestamp":"2026-04-27T06:09:10.005Z"}
+{"level":"info","message":"TLE: Fetched 28 objects for group stations (SATELLITE)","timestamp":"2026-04-27T06:09:10.564Z"}
+{"level":"info","message":"TLE: Fetched 148 objects for group visual (SATELLITE)","timestamp":"2026-04-27T06:09:11.150Z"}
+{"level":"info","message":"TLE: Fetched 28 objects for group stations (SATELLITE)","timestamp":"2026-04-27T06:09:11.252Z"}
+{"level":"info","message":"TLE: Fetched 70 objects for group weather (SATELLITE)","timestamp":"2026-04-27T06:09:11.462Z"}
+{"level":"warn","message":"TLE: Failed to fetch group active: Request failed with status code 403","timestamp":"2026-04-27T06:09:11.764Z"}
+{"level":"info","message":"TLE: Fetched 148 objects for group visual (SATELLITE)","timestamp":"2026-04-27T06:09:11.866Z"}
+{"level":"info","message":"TLE: Fetched 108 objects for group iridium-33-debris (DEBRIS)","timestamp":"2026-04-27T06:09:12.089Z"}
+{"level":"info","message":"TLE: Fetched 70 objects for group weather (SATELLITE)","timestamp":"2026-04-27T06:09:12.179Z"}
+{"level":"warn","message":"TLE: Failed to fetch group active: Request failed with status code 403","timestamp":"2026-04-27T06:09:12.485Z"}
+{"level":"info","message":"TLE: Fetched 585 objects for group cosmos-2251-debris (DEBRIS)","timestamp":"2026-04-27T06:09:12.713Z"}
+{"level":"info","message":"TLE: Fetched 108 objects for group iridium-33-debris (DEBRIS)","timestamp":"2026-04-27T06:09:12.798Z"}
+{"level":"info","message":"TLE: Fetched 585 objects for group cosmos-2251-debris (DEBRIS)","timestamp":"2026-04-27T06:09:13.439Z"}
+{"level":"info","message":"TLE: Fetched 1867 objects for group fengyun-1c-debris (DEBRIS)","timestamp":"2026-04-27T06:09:13.520Z"}
+{"level":"info","message":"TLE: Fetched 4 objects for group cosmos-1408-debris (DEBRIS)","timestamp":"2026-04-27T06:09:13.837Z"}
+{"level":"info","message":"TLE: Successfully consolidated 2858 unique objects (Local + Live)","timestamp":"2026-04-27T06:09:14.120Z"}
+{"level":"info","message":"TLE: Fetched 1867 objects for group fengyun-1c-debris (DEBRIS)","timestamp":"2026-04-27T06:09:14.338Z"}
+{"level":"info","message":"TLE: Fetched 4 objects for group cosmos-1408-debris (DEBRIS)","timestamp":"2026-04-27T06:09:14.638Z"}
+{"level":"info","message":"TLE: Successfully consolidated 2858 unique objects (Local + Live)","timestamp":"2026-04-27T06:09:15.044Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T06:09:17.299Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T06:09:17.306Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T06:09:17.311Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T06:09:17.315Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:09:20.006Z"}
+{"level":"info","message":"Automation: Initial TLE sweep complete.","timestamp":"2026-04-27T06:09:23.015Z"}
+{"level":"info","message":"Automation: Initial collision sweep complete. Found 0 events.","timestamp":"2026-04-27T06:09:23.769Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T06:09:27.295Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T06:09:27.297Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T06:09:27.299Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T06:09:27.300Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:09:30.004Z"}
+{"level":"info","message":"GET /api/satellites?limit=1000","timestamp":"2026-04-27T06:09:32.371Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T06:09:32.374Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T06:09:32.377Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T06:09:32.381Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T06:09:32.384Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T06:09:32.394Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T06:09:32.406Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T06:09:32.790Z"}
+{"level":"info","message":"GET /api/satellites?limit=1000","timestamp":"2026-04-27T06:09:32.873Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T06:09:32.964Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T06:09:37.295Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T06:09:37.297Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T06:09:37.299Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T06:09:37.301Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:09:40.005Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T06:09:46.886Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T06:09:46.888Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T06:09:46.891Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T06:09:46.893Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:09:50.008Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T06:09:56.883Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T06:09:56.884Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T06:09:56.884Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T06:09:56.885Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:10:00.008Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T06:10:06.885Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T06:10:06.887Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T06:10:06.889Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T06:10:06.891Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:10:10.008Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T06:10:16.885Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T06:10:16.887Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T06:10:16.889Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T06:10:16.891Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:10:20.009Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T06:10:26.884Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T06:10:26.887Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T06:10:26.889Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T06:10:26.890Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:10:30.007Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T06:10:36.886Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T06:10:36.888Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T06:10:36.890Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T06:10:36.891Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:10:40.008Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T06:10:46.885Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T06:10:46.888Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T06:10:46.889Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T06:10:46.891Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:10:50.008Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T06:10:56.885Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T06:10:56.887Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T06:10:56.888Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T06:10:56.890Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:11:00.008Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T06:11:06.886Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T06:11:06.888Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T06:11:06.890Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T06:11:06.891Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:11:10.007Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T06:11:16.884Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T06:11:16.885Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T06:11:16.885Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T06:11:16.886Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:11:20.008Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T06:11:26.886Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T06:11:26.888Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T06:11:26.890Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T06:11:26.891Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:11:30.008Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T06:11:36.885Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T06:11:36.887Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T06:11:36.888Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T06:11:36.890Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:11:40.008Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T06:11:46.886Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T06:11:46.888Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T06:11:46.890Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T06:11:46.892Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:11:50.009Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T06:11:56.888Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T06:11:56.891Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T06:11:56.892Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T06:11:56.895Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:12:00.010Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T06:12:06.887Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T06:12:06.889Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T06:12:06.891Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T06:12:06.893Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:12:10.009Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T06:12:16.888Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T06:12:16.891Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T06:12:16.892Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T06:12:16.894Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:12:20.009Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T06:12:26.893Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T06:12:26.896Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T06:12:26.897Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T06:12:26.900Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:12:30.010Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T06:12:36.886Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T06:12:36.889Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T06:12:36.891Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T06:12:36.893Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:12:40.009Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T06:12:46.888Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T06:12:46.890Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T06:12:46.892Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T06:12:46.895Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:12:50.009Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T06:12:56.889Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T06:12:56.891Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T06:12:56.893Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T06:12:56.895Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:13:00.010Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T06:13:06.888Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T06:13:06.890Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T06:13:06.892Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T06:13:06.895Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:13:10.010Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T06:13:17.295Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T06:13:17.297Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T06:13:17.298Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T06:13:17.299Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:13:20.006Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T06:13:26.885Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T06:13:26.886Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T06:13:26.887Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T06:13:26.888Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:13:30.008Z"}
+{"level":"info","message":"GET /api/satellites?limit=1000","timestamp":"2026-04-27T06:13:30.953Z"}
+{"level":"info","message":"GET /api/satellites?limit=1000","timestamp":"2026-04-27T06:13:31.435Z"}
+{"level":"info","message":"GET /api/satellites?limit=1000","timestamp":"2026-04-27T06:13:31.744Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T06:13:31.761Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T06:13:31.762Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T06:13:31.762Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T06:13:31.763Z"}
+{"level":"info","message":"GET /api/satellites?limit=1000","timestamp":"2026-04-27T06:13:31.764Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T06:13:31.781Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T06:13:31.782Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T06:13:32.288Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T06:13:32.438Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:13:40.010Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T06:13:41.760Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T06:13:41.762Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T06:13:41.766Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T06:13:41.767Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:13:50.009Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T06:13:51.759Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T06:13:51.761Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T06:13:51.765Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T06:13:51.767Z"}
+{"level":"info","message":"GET /api/satellites?limit=1000","timestamp":"2026-04-27T06:13:56.385Z"}
+{"level":"info","message":"GET /api/satellites?limit=1000","timestamp":"2026-04-27T06:13:57.285Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:14:00.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:14:10.007Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:14:20.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:14:30.008Z"}
+{"level":"info","message":"GET /api/satellites?limit=1000","timestamp":"2026-04-27T06:14:37.666Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T06:14:37.669Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T06:14:37.671Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T06:14:37.674Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T06:14:37.677Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T06:14:37.715Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T06:14:37.727Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T06:14:38.630Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T06:14:38.751Z"}
+{"level":"info","message":"GET /api/satellites?limit=1000","timestamp":"2026-04-27T06:14:38.835Z"}
+{"level":"info","message":"GET /api/satellites?limit=1000","timestamp":"2026-04-27T06:14:38.862Z"}
+{"level":"info","message":"GET /api/satellites?limit=1000","timestamp":"2026-04-27T06:14:38.892Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:14:40.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:14:50.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:15:00.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:15:10.008Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:15:20.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:15:30.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:15:40.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:15:50.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:16:00.007Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:16:10.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:16:20.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:16:30.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:16:40.008Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:16:50.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:17:00.007Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:17:10.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:17:20.008Z"}
+{"level":"info","message":"GET /api/satellites?limit=1000","timestamp":"2026-04-27T06:17:28.433Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T06:17:28.435Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T06:17:28.437Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T06:17:28.439Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T06:17:28.441Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T06:17:28.456Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T06:17:28.457Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T06:17:28.780Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T06:17:28.825Z"}
+{"level":"info","message":"GET /api/satellites?limit=1000","timestamp":"2026-04-27T06:17:28.924Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:17:30.008Z"}
+{"level":"info","message":"GET /api/satellites?limit=1000","timestamp":"2026-04-27T06:17:38.352Z"}
+{"level":"info","message":"GET /api/satellites?limit=1000","timestamp":"2026-04-27T06:17:38.723Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:17:40.010Z"}
+{"level":"info","message":"GET /api/analytics/prediction/growth","timestamp":"2026-04-27T06:17:46.082Z"}
+{"level":"info","message":"GET /api/analytics/prediction/risk-matrix","timestamp":"2026-04-27T06:17:46.085Z"}
+{"level":"info","message":"GET /api/analytics/anomalies","timestamp":"2026-04-27T06:17:46.089Z"}
+{"level":"info","message":"GET /api/analytics/prediction/orbital-decay","timestamp":"2026-04-27T06:17:46.092Z"}
+{"level":"info","message":"GET /api/analytics/prediction/conjunction-frequency","timestamp":"2026-04-27T06:17:46.095Z"}
+{"level":"info","message":"GET /api/analytics/prediction/debris-sources","timestamp":"2026-04-27T06:17:46.098Z"}
+{"level":"info","message":"GET /api/analytics/prediction/kessler-index","timestamp":"2026-04-27T06:17:46.101Z"}
+{"level":"info","message":"GET /api/analytics/space-weather","timestamp":"2026-04-27T06:17:46.104Z"}
+{"level":"info","message":"GET /api/analytics/prediction/risk-matrix","timestamp":"2026-04-27T06:17:46.112Z"}
+{"level":"info","message":"GET /api/analytics/prediction/orbital-decay","timestamp":"2026-04-27T06:17:46.118Z"}
+{"level":"info","message":"GET /api/analytics/prediction/debris-sources","timestamp":"2026-04-27T06:17:46.120Z"}
+{"level":"info","message":"GET /api/analytics/prediction/conjunction-frequency","timestamp":"2026-04-27T06:17:46.122Z"}
+{"level":"info","message":"GET /api/analytics/prediction/kessler-index","timestamp":"2026-04-27T06:17:46.134Z"}
+{"level":"info","message":"GET /api/analytics/prediction/growth","timestamp":"2026-04-27T06:17:46.143Z"}
+{"level":"info","message":"GET /api/analytics/anomalies","timestamp":"2026-04-27T06:17:46.309Z"}
+{"level":"info","message":"GET /api/analytics/space-weather","timestamp":"2026-04-27T06:17:47.250Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:17:50.007Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:18:00.007Z"}
+{"level":"info","message":"GET /api/satellites?limit=1000","timestamp":"2026-04-27T06:18:08.389Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T06:18:08.390Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T06:18:08.390Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T06:18:08.391Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T06:18:08.393Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T06:18:08.398Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T06:18:08.399Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T06:18:08.820Z"}
+{"level":"info","message":"GET /api/satellites?limit=1000","timestamp":"2026-04-27T06:18:08.822Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T06:18:08.835Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:18:10.008Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T06:18:18.409Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T06:18:18.412Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T06:18:18.413Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T06:18:18.417Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:18:20.009Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T06:18:28.407Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T06:18:28.410Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T06:18:28.411Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T06:18:28.414Z"}
+{"level":"info","message":"GET /api/analytics/prediction/growth","timestamp":"2026-04-27T06:18:28.659Z"}
+{"level":"info","message":"GET /api/analytics/prediction/risk-matrix","timestamp":"2026-04-27T06:18:28.663Z"}
+{"level":"info","message":"GET /api/analytics/prediction/orbital-decay","timestamp":"2026-04-27T06:18:28.665Z"}
+{"level":"info","message":"GET /api/analytics/prediction/conjunction-frequency","timestamp":"2026-04-27T06:18:28.668Z"}
+{"level":"info","message":"GET /api/analytics/prediction/debris-sources","timestamp":"2026-04-27T06:18:28.676Z"}
+{"level":"info","message":"GET /api/analytics/prediction/kessler-index","timestamp":"2026-04-27T06:18:28.686Z"}
+{"level":"info","message":"GET /api/analytics/anomalies","timestamp":"2026-04-27T06:18:28.688Z"}
+{"level":"info","message":"GET /api/analytics/space-weather","timestamp":"2026-04-27T06:18:28.690Z"}
+{"level":"info","message":"GET /api/analytics/prediction/risk-matrix","timestamp":"2026-04-27T06:18:28.707Z"}
+{"level":"info","message":"GET /api/analytics/prediction/orbital-decay","timestamp":"2026-04-27T06:18:28.711Z"}
+{"level":"info","message":"GET /api/analytics/prediction/conjunction-frequency","timestamp":"2026-04-27T06:18:28.730Z"}
+{"level":"info","message":"GET /api/analytics/prediction/debris-sources","timestamp":"2026-04-27T06:18:28.733Z"}
+{"level":"info","message":"GET /api/analytics/prediction/kessler-index","timestamp":"2026-04-27T06:18:28.734Z"}
+{"level":"info","message":"GET /api/analytics/prediction/growth","timestamp":"2026-04-27T06:18:28.745Z"}
+{"level":"info","message":"GET /api/analytics/anomalies","timestamp":"2026-04-27T06:18:29.073Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:18:30.006Z"}
+{"level":"info","message":"GET /api/analytics/space-weather","timestamp":"2026-04-27T06:18:30.886Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:18:40.008Z"}
+{"level":"info","message":"GET /api/satellites?limit=1000","timestamp":"2026-04-27T06:18:42.745Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T06:18:42.747Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T06:18:42.749Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T06:18:42.751Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T06:18:42.752Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T06:18:42.761Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T06:18:42.762Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T06:18:43.032Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T06:18:43.089Z"}
+{"level":"info","message":"GET /api/satellites?limit=1000","timestamp":"2026-04-27T06:18:43.205Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:18:50.009Z"}
+{"level":"info","message":"GET /api/analytics/distribution","timestamp":"2026-04-27T06:18:52.767Z"}
+{"level":"info","message":"GET /api/analytics/summary","timestamp":"2026-04-27T06:18:52.769Z"}
+{"level":"info","message":"GET /api/analytics/risk-trend","timestamp":"2026-04-27T06:18:52.771Z"}
+{"level":"info","message":"GET /api/analytics/history?limit=50","timestamp":"2026-04-27T06:18:52.774Z"}
+{"level":"info","message":"GET /api/analytics/prediction/growth","timestamp":"2026-04-27T06:18:57.815Z"}
+{"level":"info","message":"GET /api/analytics/prediction/risk-matrix","timestamp":"2026-04-27T06:18:57.819Z"}
+{"level":"info","message":"GET /api/analytics/prediction/orbital-decay","timestamp":"2026-04-27T06:18:57.822Z"}
+{"level":"info","message":"GET /api/analytics/prediction/conjunction-frequency","timestamp":"2026-04-27T06:18:57.824Z"}
+{"level":"info","message":"GET /api/analytics/prediction/debris-sources","timestamp":"2026-04-27T06:18:57.827Z"}
+{"level":"info","message":"GET /api/analytics/prediction/kessler-index","timestamp":"2026-04-27T06:18:57.829Z"}
+{"level":"info","message":"GET /api/analytics/anomalies","timestamp":"2026-04-27T06:18:57.840Z"}
+{"level":"info","message":"GET /api/analytics/space-weather","timestamp":"2026-04-27T06:18:57.843Z"}
+{"level":"info","message":"GET /api/analytics/prediction/risk-matrix","timestamp":"2026-04-27T06:18:57.853Z"}
+{"level":"info","message":"GET /api/analytics/prediction/orbital-decay","timestamp":"2026-04-27T06:18:57.857Z"}
+{"level":"info","message":"GET /api/analytics/prediction/conjunction-frequency","timestamp":"2026-04-27T06:18:57.859Z"}
+{"level":"info","message":"GET /api/analytics/prediction/debris-sources","timestamp":"2026-04-27T06:18:57.884Z"}
+{"level":"info","message":"GET /api/analytics/prediction/kessler-index","timestamp":"2026-04-27T06:18:57.890Z"}
+{"level":"info","message":"GET /api/analytics/prediction/growth","timestamp":"2026-04-27T06:18:57.892Z"}
+{"level":"info","message":"GET /api/analytics/anomalies","timestamp":"2026-04-27T06:18:58.281Z"}
+{"level":"info","message":"GET /api/analytics/space-weather","timestamp":"2026-04-27T06:18:59.654Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:19:00.007Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:19:10.007Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:19:20.007Z"}
+{"level":"info","message":"GET /api/analytics/prediction/growth","timestamp":"2026-04-27T06:19:26.271Z"}
+{"level":"info","message":"GET /api/analytics/prediction/risk-matrix","timestamp":"2026-04-27T06:19:26.273Z"}
+{"level":"info","message":"GET /api/analytics/prediction/orbital-decay","timestamp":"2026-04-27T06:19:26.274Z"}
+{"level":"info","message":"GET /api/analytics/prediction/conjunction-frequency","timestamp":"2026-04-27T06:19:26.274Z"}
+{"level":"info","message":"GET /api/analytics/prediction/debris-sources","timestamp":"2026-04-27T06:19:26.275Z"}
+{"level":"info","message":"GET /api/analytics/prediction/kessler-index","timestamp":"2026-04-27T06:19:26.282Z"}
+{"level":"info","message":"GET /api/analytics/anomalies","timestamp":"2026-04-27T06:19:26.290Z"}
+{"level":"info","message":"GET /api/analytics/space-weather","timestamp":"2026-04-27T06:19:26.292Z"}
+{"level":"info","message":"GET /api/analytics/prediction/risk-matrix","timestamp":"2026-04-27T06:19:26.297Z"}
+{"level":"info","message":"GET /api/analytics/prediction/orbital-decay","timestamp":"2026-04-27T06:19:26.299Z"}
+{"level":"info","message":"GET /api/analytics/prediction/conjunction-frequency","timestamp":"2026-04-27T06:19:26.300Z"}
+{"level":"info","message":"GET /api/analytics/prediction/debris-sources","timestamp":"2026-04-27T06:19:26.303Z"}
+{"level":"info","message":"GET /api/analytics/prediction/kessler-index","timestamp":"2026-04-27T06:19:26.304Z"}
+{"level":"info","message":"GET /api/analytics/prediction/growth","timestamp":"2026-04-27T06:19:26.311Z"}
+{"level":"info","message":"GET /api/analytics/anomalies","timestamp":"2026-04-27T06:19:26.427Z"}
+{"level":"info","message":"GET /api/analytics/space-weather","timestamp":"2026-04-27T06:19:26.785Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:19:30.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:19:40.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:20:00.007Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:20:10.008Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:20:20.004Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:20:30.008Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:20:40.007Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:20:50.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:21:00.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:21:10.003Z"}
+{"level":"info","message":"GET /api/analytics/prediction/growth","timestamp":"2026-04-27T06:21:10.659Z"}
+{"level":"info","message":"GET /api/analytics/prediction/risk-matrix","timestamp":"2026-04-27T06:21:10.660Z"}
+{"level":"info","message":"GET /api/analytics/prediction/orbital-decay","timestamp":"2026-04-27T06:21:10.662Z"}
+{"level":"info","message":"GET /api/analytics/prediction/conjunction-frequency","timestamp":"2026-04-27T06:21:10.664Z"}
+{"level":"info","message":"GET /api/analytics/prediction/debris-sources","timestamp":"2026-04-27T06:21:10.665Z"}
+{"level":"info","message":"GET /api/analytics/prediction/kessler-index","timestamp":"2026-04-27T06:21:10.666Z"}
+{"level":"info","message":"GET /api/analytics/anomalies","timestamp":"2026-04-27T06:21:10.670Z"}
+{"level":"info","message":"GET /api/analytics/space-weather","timestamp":"2026-04-27T06:21:10.675Z"}
+{"level":"info","message":"GET /api/analytics/prediction/risk-matrix","timestamp":"2026-04-27T06:21:10.684Z"}
+{"level":"info","message":"GET /api/analytics/prediction/orbital-decay","timestamp":"2026-04-27T06:21:10.685Z"}
+{"level":"info","message":"GET /api/analytics/prediction/conjunction-frequency","timestamp":"2026-04-27T06:21:10.691Z"}
+{"level":"info","message":"GET /api/analytics/prediction/debris-sources","timestamp":"2026-04-27T06:21:10.695Z"}
+{"level":"info","message":"GET /api/analytics/prediction/kessler-index","timestamp":"2026-04-27T06:21:10.698Z"}
+{"level":"info","message":"GET /api/analytics/prediction/growth","timestamp":"2026-04-27T06:21:10.704Z"}
+{"level":"info","message":"GET /api/analytics/anomalies","timestamp":"2026-04-27T06:21:10.815Z"}
+{"level":"info","message":"GET /api/analytics/space-weather","timestamp":"2026-04-27T06:21:12.184Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:36:50.008Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:37:00.011Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:37:10.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:37:20.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:37:30.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:52:50.008Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:53:00.010Z"}
+{"level":"error","message":"Automation 10s loop error: Connection to 127.0.0.1:27017 interrupted due to server monitor timeout","timestamp":"2026-04-27T06:58:25.145Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:58:30.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:58:40.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:58:50.008Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:59:00.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T06:59:10.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T07:17:50.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T07:18:00.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T07:18:10.008Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T07:18:20.008Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T07:18:30.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T07:35:40.007Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T07:36:40.007Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T07:36:50.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T07:37:00.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T07:37:10.007Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T07:37:20.007Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T07:53:30.008Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T07:53:40.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T07:53:50.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T07:54:00.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T08:10:30.007Z"}
+{"level":"info","message":"TLE: Starting global TLE fetch from Celestrak...","timestamp":"2026-04-27T08:10:30.007Z"}
+{"level":"info","message":"TLE: Loaded 52 satellites from local seed file","timestamp":"2026-04-27T08:10:30.008Z"}
+{"level":"info","message":"TLE: Fetched 28 objects for group stations (SATELLITE)","timestamp":"2026-04-27T08:10:31.530Z"}
+{"level":"info","message":"TLE: Fetched 148 objects for group visual (SATELLITE)","timestamp":"2026-04-27T08:10:32.239Z"}
+{"level":"info","message":"TLE: Fetched 70 objects for group weather (SATELLITE)","timestamp":"2026-04-27T08:10:32.639Z"}
+{"level":"info","message":"TLE: Fetched 15213 objects for group active (SATELLITE)","timestamp":"2026-04-27T08:10:38.881Z"}
+{"level":"info","message":"TLE: Fetched 108 objects for group iridium-33-debris (DEBRIS)","timestamp":"2026-04-27T08:10:39.378Z"}
+{"level":"info","message":"TLE: Fetched 585 objects for group cosmos-2251-debris (DEBRIS)","timestamp":"2026-04-27T08:10:39.848Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T08:10:40.074Z"}
+{"level":"info","message":"TLE: Starting global TLE fetch from Celestrak...","timestamp":"2026-04-27T08:10:40.074Z"}
+{"level":"info","message":"TLE: Loaded 52 satellites from local seed file","timestamp":"2026-04-27T08:10:40.075Z"}
+{"level":"info","message":"TLE: Fetched 1867 objects for group fengyun-1c-debris (DEBRIS)","timestamp":"2026-04-27T08:10:40.477Z"}
+{"level":"info","message":"TLE: Fetched 4 objects for group cosmos-1408-debris (DEBRIS)","timestamp":"2026-04-27T08:10:40.860Z"}
+{"level":"info","message":"TLE: Successfully consolidated 17960 unique objects (Local + Live)","timestamp":"2026-04-27T08:10:41.215Z"}
+{"level":"info","message":"TLE: Fetched 28 objects for group stations (SATELLITE)","timestamp":"2026-04-27T08:10:43.005Z"}
+{"level":"info","message":"TLE: Fetched 148 objects for group visual (SATELLITE)","timestamp":"2026-04-27T08:10:43.901Z"}
+{"level":"info","message":"TLE: Fetched 70 objects for group weather (SATELLITE)","timestamp":"2026-04-27T08:10:44.300Z"}
+{"level":"warn","message":"TLE: Failed to fetch group active: Request failed with status code 403","timestamp":"2026-04-27T08:10:44.752Z"}
+{"level":"info","message":"TLE: Fetched 108 objects for group iridium-33-debris (DEBRIS)","timestamp":"2026-04-27T08:10:45.326Z"}
+{"level":"info","message":"TLE: Fetched 585 objects for group cosmos-2251-debris (DEBRIS)","timestamp":"2026-04-27T08:10:46.217Z"}
+{"level":"info","message":"TLE: Fetched 1867 objects for group fengyun-1c-debris (DEBRIS)","timestamp":"2026-04-27T08:10:47.282Z"}
+{"level":"info","message":"TLE: Fetched 4 objects for group cosmos-1408-debris (DEBRIS)","timestamp":"2026-04-27T08:10:47.775Z"}
+{"level":"info","message":"TLE: Successfully consolidated 2858 unique objects (Local + Live)","timestamp":"2026-04-27T08:10:48.217Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T08:10:50.014Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T08:22:10.008Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T08:22:20.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T08:22:30.011Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T08:22:40.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T08:22:50.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T08:30:00.008Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T08:30:10.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T08:30:20.008Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T08:30:30.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T08:46:50.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T08:47:40.277Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T08:47:50.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T08:48:00.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T08:48:10.011Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T08:48:20.012Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T08:59:50.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T09:00:00.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T09:04:10.238Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T09:04:20.069Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T09:04:30.021Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T09:04:40.016Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T09:20:00.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T09:20:10.023Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T09:20:20.019Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T09:23:10.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T09:23:20.013Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T09:39:40.008Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T09:39:50.012Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T09:40:00.012Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T09:46:40.820Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T09:46:50.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T09:47:00.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T09:47:10.007Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T09:51:30.005Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T09:51:40.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T09:51:50.008Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T09:52:00.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T09:52:10.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T10:08:20.006Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T10:24:10.005Z"}
+{"level":"info","message":"TLE: Starting global TLE fetch from Celestrak...","timestamp":"2026-04-27T10:24:10.006Z"}
+{"level":"info","message":"TLE: Loaded 52 satellites from local seed file","timestamp":"2026-04-27T10:24:10.006Z"}
+{"level":"warn","message":"TLE: Failed to fetch group stations: getaddrinfo ENOTFOUND celestrak.org","timestamp":"2026-04-27T10:24:10.023Z"}
+{"level":"warn","message":"TLE: Failed to fetch group visual: getaddrinfo ENOTFOUND celestrak.org","timestamp":"2026-04-27T10:24:10.026Z"}
+{"level":"warn","message":"TLE: Failed to fetch group weather: getaddrinfo ENOTFOUND celestrak.org","timestamp":"2026-04-27T10:24:10.028Z"}
+{"level":"warn","message":"TLE: Failed to fetch group active: getaddrinfo ENOTFOUND celestrak.org","timestamp":"2026-04-27T10:24:10.031Z"}
+{"level":"warn","message":"TLE: Failed to fetch group iridium-33-debris: getaddrinfo ENOTFOUND celestrak.org","timestamp":"2026-04-27T10:24:10.033Z"}
+{"level":"warn","message":"TLE: Failed to fetch group cosmos-2251-debris: getaddrinfo ENOTFOUND celestrak.org","timestamp":"2026-04-27T10:24:10.036Z"}
+{"level":"warn","message":"TLE: Failed to fetch group fengyun-1c-debris: getaddrinfo ENOTFOUND celestrak.org","timestamp":"2026-04-27T10:24:10.038Z"}
+{"level":"warn","message":"TLE: Failed to fetch group cosmos-1408-debris: getaddrinfo ENOTFOUND celestrak.org","timestamp":"2026-04-27T10:24:10.040Z"}
+{"level":"warn","message":"TLE: Failed to fetch group 1999-025a-debris: getaddrinfo ENOTFOUND celestrak.org","timestamp":"2026-04-27T10:24:10.043Z"}
+{"level":"info","message":"TLE: Successfully consolidated 52 unique objects (Local + Live)","timestamp":"2026-04-27T10:24:10.043Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T10:24:20.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T10:24:30.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T10:24:40.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T10:24:50.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T10:42:10.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T10:42:20.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T11:13:40.007Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T11:13:50.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T11:14:00.008Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T11:14:10.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T11:25:10.007Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T11:25:20.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T11:25:30.009Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T11:25:40.008Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T11:25:50.010Z"}
+{"level":"info","message":"Automation: Running lively update (10s interval)...","timestamp":"2026-04-27T11:57:00.005Z"}
